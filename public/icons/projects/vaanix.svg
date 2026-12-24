@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="VaaniX logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#24162a"/>
+      <stop offset="100%" stop-color="#110d18"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <linearGradient id="mic" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fce7f3"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <g filter="url(#glow)">
+    <path d="M24 64 C30 50 36 50 42 64 C48 78 54 78 60 64 C66 50 72 50 78 64 C84 78 90 78 96 64 C100 56 102 56 104 64" fill="none" stroke="url(#wave)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M28 64 C34 56 38 56 44 64 C50 72 56 72 62 64 C68 56 74 56 80 64 C86 72 92 72 98 64" fill="none" stroke="#f9a8d4" stroke-width="1.2" stroke-linecap="round" opacity=".45"/>
+    <rect x="56" y="34" width="16" height="28" rx="8" fill="none" stroke="url(#mic)" stroke-width="2.2"/>
+    <path d="M50 58 C50 68 56 74 64 74 C72 74 78 68 78 58" fill="none" stroke="#f9a8d4" stroke-width="2" stroke-linecap="round"/>
+    <path d="M64 74 V84 M56 84 H72" fill="none" stroke="#f9a8d4" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="96" cy="40" r="2" fill="#7dd3fc"/>
+    <circle cx="32" cy="88" r="1.8" fill="#c084fc"/>
+  </g>
+</svg>

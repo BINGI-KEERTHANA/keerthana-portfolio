@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="IoT Guardian logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13261f"/>
+      <stop offset="100%" stop-color="#091311"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="shield2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity=".05"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <g filter="url(#glow)">
+    <path d="M64 24 L96 36 V62 C96 82 82 96 64 104 C46 96 32 82 32 62 V36 Z" fill="url(#shield2)" stroke="url(#shield)" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M64 34 L86 42 V62 C86 76 76 86 64 92 C52 86 42 76 42 62 V42 Z" fill="none" stroke="#6ee7b7" stroke-opacity=".35" stroke-width="1.5"/>
+    <circle cx="64" cy="60" r="5" fill="#86efac"/>
+    <circle cx="50" cy="52" r="3" fill="#7dd3fc"/>
+    <circle cx="78" cy="52" r="3" fill="#7dd3fc"/>
+    <circle cx="52" cy="74" r="3" fill="#7dd3fc"/>
+    <circle cx="76" cy="74" r="3" fill="#7dd3fc"/>
+    <path d="M64 60 L50 52 M64 60 L78 52 M64 60 L52 74 M64 60 L76 74 M50 52 L52 74 M78 52 L76 74" stroke="#93c5fd" stroke-width="1.4" stroke-linecap="round" opacity=".9"/>
+    <path d="M57 61 L62 66 L72 54" fill="none" stroke="#ecfdf5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

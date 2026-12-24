@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Nirva logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16261f"/>
+      <stop offset="100%" stop-color="#0a1411"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2f7ec"/>
+      <stop offset="100%" stop-color="#86efac"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="1.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <g filter="url(#glow)">
+    <path d="M64 22 L98 35 V63 C98 84 83 99 64 108 C45 99 30 84 30 63 V35 Z" fill="#22c55e" fill-opacity=".10" stroke="url(#shield)" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="52" y="42" width="24" height="42" rx="5" fill="none" stroke="url(#phone)" stroke-width="2.2"/>
+    <line x1="60" y1="77" x2="68" y2="77" stroke="#d1fae5" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="64" cy="58" r="6.5" fill="none" stroke="#86efac" stroke-width="1.8"/>
+    <path d="M64 54 V58 L67 60" fill="none" stroke="#86efac" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M43 52 L48 57 M85 52 L80 57 M43 74 L48 69 M85 74 L80 69" stroke="#4ade80" stroke-width="1.5" stroke-linecap="round" opacity=".8"/>
+  </g>
+</svg>
