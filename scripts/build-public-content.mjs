@@ -22,9 +22,20 @@ const requiredSources = [
   'content/skills-presentation.json',
 ]
 const hasSources = requiredSources.every((p) => fs.existsSync(path.join(root, p)))
+const activeContentPath = 'src/generated/content.json'
+const publicContentPath = 'src/generated/content.public.json'
+const localContentPath = 'src/generated/content.local.json'
 
 if (!hasSources) {
-  console.log(`content: source data not present (${mode}); using existing generated content.`)
+  const publicSafe = path.join(root, publicContentPath)
+  if (fs.existsSync(publicSafe)) {
+    const raw = fs.readFileSync(publicSafe, 'utf8')
+    fs.mkdirSync(path.dirname(path.join(root, activeContentPath)), { recursive: true })
+    fs.writeFileSync(path.join(root, activeContentPath), raw)
+    console.log(`content: source data not present (${mode}); using tracked public-safe content.`)
+  } else {
+    console.log(`content: source data not present (${mode}); using existing generated content.`)
+  }
 } else {
 const profile = read('data/profile.json')
 const projects = read('data/projects.json')
@@ -318,7 +329,13 @@ const out = {
   },
 }
 
-write('src/generated/content.json', deepScrub(out))
+  const cleaned = deepScrub(out)
+  // Always write active content for the current build mode.
+  write(activeContentPath, cleaned)
+  // Persist local preview content separately. Never overwrite tracked public-safe content.
+  if (mode !== 'public') {
+    write(localContentPath, cleaned)
+  }
   console.log(`content generated (${mode}) projects=${publishableProjects.length} skills=${out.skills.length}`)
 }
 

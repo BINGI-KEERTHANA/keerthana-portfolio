@@ -45,6 +45,10 @@ public/certificates/*.pdf
 .tmp*
 *.log
 
+# Generated content (active/local runtime outputs; tracked public-safe file is content.public.json)
+/src/generated/content.json
+/src/generated/content.local.json
+
 # Local backups / temp
 /tmp/
 
