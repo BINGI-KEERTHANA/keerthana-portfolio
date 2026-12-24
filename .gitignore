@@ -21,15 +21,15 @@ Thumbs.db
 !.vscode/extensions.json
 
 # Internal/local-only source data and editorial copies (sensitive/restricted metadata)
-data/
-content/
-design/
+/data/
+/content/
+/design/
 
 # Internal phase reports, screenshots, backups
-docs/
+/docs/
 
 # Local private assets (never publish)
-local-assets/
+/local-assets/
 
 # Private personal files
 **/*[Rr][Ee][Ss][Uu][Mm][Ee]*.pdf

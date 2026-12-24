@@ -1,0 +1,4346 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-24T16:52:52.612Z",
+    "mode": "public"
+  },
+  "site": {
+    "hero": {
+      "eyebrow": "Hello, I'm",
+      "headline": "Keerthana Bingi",
+      "subheadline": "A Computer Science and Engineering student specializing in Cyber Security, with hands-on experience in full-stack development, applied AI and open-source software.",
+      "primaryCta": {
+        "label": "View Projects",
+        "href": "#projects"
+      },
+      "secondaryCta": {
+        "label": "View Experience",
+        "href": "#experience"
+      },
+      "role": "Software Developer",
+      "tagline": "Building secure, intelligent software that solves real problems."
+    },
+    "about": {
+      "sectionTitle": "About",
+      "short": "Computer Science and Engineering student specializing in Cyber Security, with hands-on experience in full-stack development, applied AI and open-source software.",
+      "long": [
+        "I'm Keerthana Bingi, a Computer Science and Engineering student specializing in Cyber Security at Malla Reddy Engineering College (2022–2026), with hands-on experience in full-stack development, applied AI and open-source software.",
+        "I enjoy building practical solutions across web, mobile, and AI — from privacy-focused security tools to transparent machine learning applications. Through my internship at Swecha Telangana, I’ve contributed to open-source products through feature development, debugging, testing, and collaborative code review.",
+        "I’m looking for an entry-level software development opportunity where I can contribute to real products, learn from strong engineering teams, and continue growing as a developer."
+      ],
+      "technicalInterests": [
+        "Full-stack product development",
+        "Applied AI and ML systems",
+        "Cyber security and privacy-focused tools",
+        "Android development",
+        "Developer tooling and open-source collaboration"
+      ],
+      "careerObjective": "Seeking an entry-level software development opportunity to apply my Python, web, and machine-learning foundations, grow through real-world engineering practice, and contribute to meaningful products.",
+      "education": {
+        "degree": "B.Tech in Computer Science and Engineering (Cyber Security)",
+        "institution": "Mallareddy Engineering College (MREC), Malkajgiri, Telangana",
+        "period": "2022–2026",
+        "statusNote": "Final-year student",
+        "cgpa": "8.49/10"
+      }
+    },
+    "contact": {
+      "headline": "Let’s build something useful.",
+      "subtext": "I’m open to entry-level software development roles, internships, and open-source collaboration.",
+      "email": {
+        "value": "keerthanabingi19@gmail.com",
+        "publish": true
+      },
+      "linkedin": {
+        "value": "https://www.linkedin.com/in/bingi-keerthana/",
+        "label": "LinkedIn",
+        "publish": true
+      },
+      "github": {
+        "value": "https://github.com/BINGI-KEERTHANA",
+        "label": "GitHub",
+        "publish": true
+      },
+      "gitlab": {
+        "value": "https://code.swecha.org/BINGI-KEERTHANA",
+        "label": "GitLab (Swecha)",
+        "publish": true
+      },
+      "location": {
+        "value": "Hyderabad, Telangana, India",
+        "publish": true
+      },
+      "phone": {
+        "value": null,
+        "publish": false
+      }
+    },
+    "recruiterMode": {
+      "default": false,
+      "label": "Recruiter mode",
+      "description": "A lightweight view with reduced motion, no heavy 3D effects, quick project summaries, and direct links to resume, GitHub, and contact."
+    }
+  },
+  "profile": {
+    "name": "Keerthana",
+    "headline": "Software Developer · Full-Stack, Applied AI & Open-Source Contributor",
+    "location": "Hyderabad, Telangana, India",
+    "github": "https://github.com/BINGI-KEERTHANA",
+    "gitlab": "https://code.swecha.org/BINGI-KEERTHANA",
+    "linkedin": "https://www.linkedin.com/in/bingi-keerthana/",
+    "email": "keerthanabingi19@gmail.com"
+  },
+  "projects": [
+    {
+      "id": "exohabitai",
+      "slug": "exohabitai",
+      "name": "ExoHabitAI-Vision",
+      "cardTitle": "ExoHabitAI-Vision",
+      "cardDescription": "An interactive exoplanet exploration platform using NASA data, machine learning, and 3D visualization.",
+      "summary": "ExoHabitAI-Vision is an interactive exoplanet exploration platform that uses NASA exoplanet data, machine learning, and 3D visualization to help users explore planetary data in a clear and engaging way.",
+      "problem": "Exoplanet data is complex and difficult to explore without technical context, making it hard for users to understand what the data means and compare planets meaningfully.",
+      "solution": "Built a web platform that combines NASA data, machine learning analysis, and interactive 3D visualization to make exoplanet exploration more intuitive and informative.",
+      "architecture": "",
+      "myRole": "",
+      "status": {
+        "label": "Public source available"
+      },
+      "ownership": {
+        "type": "personal"
+      },
+      "repositories": [
+        {
+          "url": "https://github.com/BINGI-KEERTHANA/ExoHabitAI-Vision",
+          "host": "github",
+          "visibility": "public",
+          "role": "primary"
+        },
+        {
+          "url": "https://github.com/BINGI-KEERTHANA/ExoHabitAI",
+          "host": "github",
+          "visibility": "public",
+          "role": "original-v1"
+        }
+      ],
+      "demos": [],
+      "skillIds": [
+        "application-security",
+        "containerization",
+        "data-provenance",
+        "flask",
+        "machine-learning",
+        "numpy",
+        "python",
+        "rest-api-design",
+        "software-testing",
+        "technical-documentation",
+        "three-js",
+        "typescript",
+        "vite"
+      ],
+      "screenshots": [],
+      "caseStudy": {
+        "overview": "ExoHabitAI-Vision is an interactive exoplanet exploration platform that uses NASA exoplanet data, machine learning, and 3D visualization to help users explore planetary data in a clear and engaging way.",
+        "problem": "Exoplanet data is complex and difficult to explore without technical context, making it hard for users to understand what the data means and compare planets meaningfully.",
+        "solution": "Built a web platform that combines NASA data, machine learning analysis, and interactive 3D visualization to make exoplanet exploration more intuitive and informative.",
+        "keyFeatures": [
+          "NASA Exoplanet Archive catalogue exploration and filtering",
+          "Planet detail views with Earth comparison",
+          "Transparent rule-based screening with abstention reasons",
+          "3D planet visualization and interactive charts",
+          "Exploratory K-Means analytics (descriptive, not predictive)",
+          "Data provenance checks and documented methodology/limits"
+        ],
+        "architectureSummary": "Vite/TypeScript frontend with Three.js visuals consumes Flask REST APIs. Backend loads a validated NASA snapshot into an in-memory SQLite catalogue; screening/analytics modules produce explainable outputs. Source-only release includes scripts, docs, and container configuration.",
+        "myRole": "Designed and built the platform end to end, including the data workflow, backend APIs, frontend experience, and 3D visualization.",
+        "teamRole": "",
+        "challengesAndSolutions": [
+          {
+            "challenge": "Avoiding misleading ML claims.",
+            "solution": "Retired the prediction endpoint, removed unsafe model use from runtime, and used transparent screening with explicit limitations."
+          },
+          {
+            "challenge": "Handling scientific data responsibly.",
+            "solution": "Added fixed query/allowlist, schema/hash validation, and source-only data workflow."
+          }
+        ],
+        "statusNote": "Public source repository available.",
+        "limitations": [
+          "No live demo is published right now.",
+          "The project is focused on exploration and analysis rather than real-time predictions."
+        ],
+        "links": [
+          {
+            "label": "GitHub (Vision)",
+            "url": "https://github.com/BINGI-KEERTHANA/ExoHabitAI-Vision",
+            "type": "repo"
+          },
+          {
+            "label": "GitHub (Original v1)",
+            "url": "https://github.com/BINGI-KEERTHANA/ExoHabitAI",
+            "type": "repo"
+          }
+        ],
+        "demoLinks": [],
+        "highlights": [
+          "Public GitHub repository",
+          "Project documentation and source code",
+          "Working application screens and visualizations"
+        ]
+      },
+      "publicVisibility": "public"
+    },
+    {
+      "id": "iot-guardian",
+      "slug": "iot-guardian",
+      "name": "IoT Guardian",
+      "cardTitle": "IoT Guardian",
+      "cardDescription": "A local IoT security dashboard that helps discover devices, review privacy risks, and apply safer DNS controls.",
+      "summary": "",
+      "problem": "",
+      "solution": "IoT Guardian separates observation, recommendation and managed application state. It discovers local neighbours read-only, reviews privacy and telemetry signals with clearly labeled states, produces dry-run plans and requires per-action approval and snapshots, offers rollback for managed state only, and provides a localhost-only managed DNS engine with observe/enforce modes, explicit consent, privacy-bounded event storage and five-language UI.",
+      "architecture": "",
+      "myRole": "",
+      "status": {
+        "label": "Public source available"
+      },
+      "ownership": {
+        "type": "personal"
+      },
+      "repositories": [
+        {
+          "url": "https://code.swecha.org/BINGI-KEERTHANA/iot-guardian",
+          "host": "gitlab",
+          "visibility": "public",
+          "role": "primary"
+        }
+      ],
+      "demos": [],
+      "skillIds": [
+        "application-security",
+        "dns-networking",
+        "html-css",
+        "internationalization",
+        "javascript",
+        "privacy-by-design",
+        "python",
+        "rest-api-design",
+        "software-testing",
+        "technical-documentation"
+      ],
+      "screenshots": [],
+      "caseStudy": {
+        "overview": "IoT Guardian is a local security and privacy control plane for home/office IoT environments. It focuses on visibility and safe action: discover devices, explain risk signals, and only apply managed controls with explicit boundaries.",
+        "problem": "IoT devices often expose unclear network behavior and privacy risks, while many tools either lack visibility or take unsafe automated actions.",
+        "solution": "Built a Python backend and web dashboard that discovers devices on the local network, highlights privacy and telemetry risks, and applies safer DNS policy controls.",
+        "keyFeatures": [
+          "Local device discovery with privacy and telemetry risk checks",
+          "DNS policy controls scoped to the local environment",
+          "Web dashboard for reviewing findings and applying safer settings"
+        ],
+        "architectureSummary": "A Python standard-library API server (`app.py`) serves JSON APIs and static dashboard assets. Modules under `src/` handle device discovery, risk checks, and DNS policy/runtime, with tests covering core behavior.",
+        "myRole": "Sole recorded developer (22/22 commits). Implemented backend modules, DNS engine/policy, security hardening, dashboard UI, i18n, tests, and documentation.",
+        "teamRole": "",
+        "challengesAndSolutions": [
+          {
+            "challenge": "Balancing usefulness with safety.",
+            "solution": "Used managed-only actions, explicit consent/mode boundaries, dry-run planning, and localhost-scoped DNS controls."
+          },
+          {
+            "challenge": "Avoiding false certainty in security findings.",
+            "solution": "Modeled observed, configured, inferred and unknown data states with documented limitations."
+          }
+        ],
+        "statusNote": "Public source repository available.",
+        "limitations": [
+          "Designed for local use and managed environments.",
+          "Live demo is not published as a hosted web app."
+        ],
+        "links": [
+          {
+            "label": "GitLab Repository",
+            "url": "https://code.swecha.org/BINGI-KEERTHANA/iot-guardian",
+            "type": "repo"
+          }
+        ],
+        "demoLinks": [],
+        "highlights": [
+          "Public source repository with automated test suite",
+          "Security threat model and feature documentation"
+        ]
+      },
+      "publicVisibility": "public"
+    },
+    {
+      "id": "nirva",
+      "slug": "nirva",
+      "name": "Nirva",
+      "cardTitle": "Nirva",
+      "cardDescription": "A privacy-focused Android launcher with app insights and safety-oriented maintenance tools.",
+      "summary": "",
+      "problem": "",
+      "solution": "Nirva combines an on-device launcher and insight dashboard with explainable privacy/performance auditing and a safety-reviewed workflow: the app itself never mutates packages; reviewed cleanup/restoration bundles are handled through an exported, checksummed, journaled workflow with a Python companion CLI using fixed ADB command vectors and rollback safety checks.",
+      "architecture": "",
+      "myRole": "",
+      "status": {
+        "label": "Public source available"
+      },
+      "ownership": {
+        "type": "personal"
+      },
+      "repositories": [
+        {
+          "url": "https://code.swecha.org/BINGI-KEERTHANA/nirva",
+          "host": "gitlab",
+          "visibility": "public",
+          "role": "primary"
+        }
+      ],
+      "demos": [],
+      "skillIds": [
+        "android",
+        "application-security",
+        "dns-networking",
+        "internationalization",
+        "jetpack-compose",
+        "kotlin",
+        "privacy-by-design",
+        "python",
+        "software-testing",
+        "technical-documentation"
+      ],
+      "screenshots": [],
+      "caseStudy": {
+        "overview": "Nirva is an Android launcher focused on calm UX and privacy visibility. It goes beyond app launching by showing permission/privacy signals and supporting a reviewed, rollback-aware maintenance workflow.",
+        "problem": "Many Android users install apps without clear visibility into privacy signals, and cleanup tools can be risky when they encourage unsafe bulk actions.",
+        "solution": "I built a Kotlin + Jetpack Compose launcher with privacy/performance insight modules and a safety-first companion workflow. The design separates observation from action and keeps maintenance steps reviewable and reversible where possible.",
+        "keyFeatures": [
+          "Jetpack Compose launcher/home experience",
+          "App discovery and package inventory",
+          "Privacy/permission signal views",
+          "Performance snapshot/export utilities",
+          "Local DNS VPN service prototype for filtering controls",
+          "Safety-reviewed cleanup/restore workflow with companion tooling"
+        ],
+        "architectureSummary": "Android app (Kotlin/Compose) structured by feature modules (`dns`, `safety`, `performance`, `apps`, `permissions`, UI). A Python companion CLI supports reviewed ADB workflows with tests and docs.",
+        "myRole": "Sole recorded developer. Implemented Android UI, DNS/safety/performance modules, companion workflow tooling, tests, and documentation.",
+        "teamRole": "",
+        "challengesAndSolutions": [
+          {
+            "challenge": "Making maintenance workflows safer.",
+            "solution": "Used review/confirmation, snapshot/export, and rollback-oriented planning rather than silent destructive actions."
+          },
+          {
+            "challenge": "Implementing DNS filtering on Android.",
+            "solution": "Built a `VpnService`-based local DNS path with explicit constraints and documented runtime limitations."
+          }
+        ],
+        "statusNote": "Public source repository available.",
+        "limitations": [
+          "Built for Android environments; no hosted web demo.",
+          "Some workflows depend on device permissions and local setup."
+        ],
+        "links": [
+          {
+            "label": "GitLab Repository",
+            "url": "https://code.swecha.org/BINGI-KEERTHANA/nirva",
+            "type": "repo"
+          },
+          {
+            "label": "Demo Video (review before publishing)",
+            "url": "https://drive.google.com/file/d/1rU7tjX-U7tvjBF06_MQmRg4PJMITIHR_/view?usp=sharing",
+            "type": "demo-unreviewed"
+          }
+        ],
+        "demoLinks": [],
+        "highlights": [
+          "Public GitLab repo and 30-commit history",
+          "305 JUnit tests and 55 Python companion tests (static counts)",
+          "Runtime and feature notes in repository documentation"
+        ]
+      },
+      "publicVisibility": "public"
+    },
+    {
+      "id": "opentv-hub",
+      "slug": "opentv-hub",
+      "name": "OpenTV Hub",
+      "cardTitle": "OpenTV Hub",
+      "cardDescription": "An Android TV launcher and management toolkit for app discovery, device audits, and safer package actions.",
+      "summary": "",
+      "problem": "",
+      "solution": "OpenTV Hub provides a TV-remote-friendly launcher/catalogue UI alongside a host-assisted toolkit: local-network discovery, explicit wireless ADB pairing, read-only device review with clearly labeled classifications, policy-gated debloat with snapshots and validation, reverse-order rollback, and an optional on-device DNS filtering VPN.",
+      "architecture": "",
+      "myRole": "",
+      "status": {
+        "label": "Public source and APK release available"
+      },
+      "ownership": {
+        "type": "personal"
+      },
+      "repositories": [
+        {
+          "url": "https://code.swecha.org/BINGI-KEERTHANA/opentv-hub",
+          "host": "gitlab",
+          "visibility": "public",
+          "role": "primary"
+        }
+      ],
+      "demos": [],
+      "skillIds": [
+        "adb",
+        "android",
+        "application-security",
+        "capacitor",
+        "dns-networking",
+        "fastapi",
+        "html-css",
+        "internationalization",
+        "java",
+        "privacy-by-design",
+        "python",
+        "react",
+        "rest-api-design",
+        "software-testing",
+        "sqlite",
+        "technical-documentation",
+        "typescript",
+        "vite"
+      ],
+      "screenshots": [],
+      "caseStudy": {
+        "overview": "OpenTV Hub combines a D-pad-friendly Android TV launcher/catalogue experience with host-assisted tooling for device discovery, diagnostics, and reversible package-management workflows.",
+        "problem": "Android TV environments can be difficult to manage: app clutter, limited visibility, and risky package changes without clear rollback paths.",
+        "solution": "I built a React/TypeScript/Capacitor frontend, native Android plugins (including DNS/NSD support), and a FastAPI + SQLite backend that uses ADB for policy-gated audit/debloat/snapshot/rollback workflows.",
+        "keyFeatures": [
+          "TV-friendly launcher/catalogue UI (D-pad oriented)",
+          "Local network discovery and ADB pairing flows",
+          "Read-only device diagnostics and safe classification",
+          "Preview/confirm/snapshot-backed package actions",
+          "Rollback manager and baseline comparison support",
+          "GitLab v1.0.0 release APK"
+        ],
+        "architectureSummary": "Frontend (React/Vite/Capacitor) + Android native Java plugins/services + FastAPI backend with SQLite and ADB audit/policy modules. Backend exposes authenticated/safe local API routes for device operations.",
+        "myRole": "Sole recorded developer. Implemented UI, backend/ADB modules, Android plugins, tests/docs, and release packaging.",
+        "teamRole": "",
+        "challengesAndSolutions": [
+          {
+            "challenge": "Reducing risk in device-modifying operations.",
+            "solution": "Added policy gating, protected-package checks, preview/confirmation, snapshots, and rollback flows."
+          },
+          {
+            "challenge": "Supporting TV-first interaction.",
+            "solution": "Designed D-pad/focus navigation and TV-oriented screens with responsive fallbacks."
+          }
+        ],
+        "statusNote": "Public source repository and release available.",
+        "limitations": [
+          "Designed for Android TV/local device workflows.",
+          "A hosted web demo is not applicable for this project."
+        ],
+        "links": [
+          {
+            "label": "GitLab Repository",
+            "url": "https://code.swecha.org/BINGI-KEERTHANA/opentv-hub",
+            "type": "repo"
+          },
+          {
+            "label": "v1.0.0 Release",
+            "url": "https://code.swecha.org/BINGI-KEERTHANA/opentv-hub/-/releases",
+            "type": "release"
+          }
+        ],
+        "demoLinks": [],
+        "highlights": [
+          "Public GitLab repo and 18-commit history",
+          "v1.0.0 release APK asset on GitLab",
+          "Frontend/backend/Android test suites and validation docs (reported)"
+        ]
+      },
+      "publicVisibility": "public"
+    },
+    {
+      "id": "vaanix",
+      "slug": "vaanix",
+      "name": "VaaniX",
+      "cardTitle": "VaaniX",
+      "cardDescription": "A multilingual text-to-speech web app for Telugu, Hindi, and English using ONNX-based models.",
+      "summary": "",
+      "problem": "",
+      "solution": "VaaniX exposes a Gradio web app that loads official Vachik Spanda ONNX models with ONNX Runtime CPU inference, preprocesses text (deterministic Hindi Devanagari G2P, English phone mapping), synthesises 16 kHz mono PCM WAV, manages loaded engines with a bounded LRU cache, and provides health checks, cleanup and Docker/Render deployment configuration.",
+      "architecture": "",
+      "myRole": "",
+      "status": {
+        "label": "Public source available"
+      },
+      "ownership": {
+        "type": "personal"
+      },
+      "repositories": [
+        {
+          "url": "https://github.com/BINGI-KEERTHANA/vaanix",
+          "host": "github",
+          "visibility": "public",
+          "role": "primary"
+        }
+      ],
+      "demos": [],
+      "skillIds": [
+        "containerization",
+        "deployment-configuration",
+        "gradio",
+        "indic-language-processing",
+        "numpy",
+        "onnx-runtime",
+        "python",
+        "software-testing",
+        "speech-synthesis",
+        "technical-documentation"
+      ],
+      "screenshots": [],
+      "caseStudy": {
+        "overview": "VaaniX is a practical TTS application focused on Indic language support. It provides a simple web interface for generating speech using official Vachik Spanda ONNX models with CPU-based inference.",
+        "problem": "High-quality Indic TTS demos are often hard to run locally or depend on paid/cloud APIs, making experimentation and access harder.",
+        "solution": "I built a Python/Gradio application that loads Vachik ONNX model components, handles language-specific text/G2P processing, generates WAV audio, and includes deployment configuration for container/Render use.",
+        "keyFeatures": [
+          "Telugu, Hindi, and English TTS support",
+          "ONNX Runtime CPU inference pipeline",
+          "Language registry and G2P/text normalization modules",
+          "WAV audio generation and download flow",
+          "Docker/Render deployment configuration",
+          "Test coverage for language/engine/health behavior (reported static tests)"
+        ],
+        "architectureSummary": "Gradio app (`app.py`) orchestrates requests through `VachikSpandaTTSEngine` and language/G2P modules in `src/`. ONNX encoder/decoder/conditioning/vocoder assets are loaded for inference; output is synthesized to WAV.",
+        "myRole": "Sole recorded developer. Implemented the TTS engine integration, language support, app UX fixes, deployment config, and tests/docs.",
+        "teamRole": "",
+        "challengesAndSolutions": [
+          {
+            "challenge": "Running multi-model TTS reliably on CPU.",
+            "solution": "Used ONNX Runtime, bounded model loading/cache settings, and clear health/config handling."
+          },
+          {
+            "challenge": "Supporting multiple scripts/languages.",
+            "solution": "Added language registry plus G2P/normalization paths for Telugu, Hindi, and English."
+          }
+        ],
+        "statusNote": "Public source repository available.",
+        "limitations": [
+          "No hosted live demo is published right now.",
+          "Model setup is required to run the full pipeline locally."
+        ],
+        "links": [
+          {
+            "label": "GitHub Repository",
+            "url": "https://github.com/BINGI-KEERTHANA/vaanix",
+            "type": "repo"
+          }
+        ],
+        "demoLinks": [],
+        "highlights": [
+          "Generated audio outputs and interface screenshots",
+          "Automated test coverage across core modules"
+        ]
+      },
+      "publicVisibility": "public"
+    },
+    {
+      "id": "corpus-insight-hub",
+      "slug": "corpus-insight-hub",
+      "name": "Corpus Insight Hub",
+      "cardTitle": "Corpus Insight Hub",
+      "cardDescription": "A dashboard for corpus workflows with audio quality analysis and summarization tools.",
+      "summary": "",
+      "problem": "",
+      "solution": "Corpus Insight Hub provides a single React dashboard on top of the Corpus API with records/search/detail, add-record and analytics views, plus two separately deployed FastAPI microservices: an audio-quality analyzer giving explainable metrics and recommendations, and a summary service that retrieves public context and translates between English and Telugu.",
+      "architecture": "",
+      "myRole": "",
+      "status": {
+        "label": "Team project with public source repositories"
+      },
+      "ownership": {
+        "type": "team"
+      },
+      "repositories": [
+        {
+          "url": "https://github.com/BINGI-KEERTHANA/Corpus-Insight-Hub",
+          "host": "github",
+          "visibility": "public",
+          "role": "primary-frontend"
+        },
+        {
+          "url": "https://github.com/BINGI-KEERTHANA/ai-summary-backend",
+          "host": "github",
+          "visibility": "public",
+          "role": "backend"
+        },
+        {
+          "url": "https://github.com/BINGI-KEERTHANA/audioquality-backend",
+          "host": "github",
+          "visibility": "public",
+          "role": "backend"
+        }
+      ],
+      "demos": [],
+      "skillIds": [
+        "audio-signal-analysis",
+        "deployment-configuration",
+        "fastapi",
+        "git-github-gitlab",
+        "numpy",
+        "python",
+        "react",
+        "rest-api-design",
+        "software-testing",
+        "tailwind-css",
+        "technical-documentation",
+        "typescript",
+        "vite"
+      ],
+      "screenshots": [],
+      "caseStudy": {
+        "overview": "Corpus Insight Hub is a web dashboard built to support corpus workflows. It brings together record browsing, audio quality analysis, and summary tools in one place.",
+        "problem": "Corpus contributors needed a simpler way to browse records, check audio quality, and generate summaries without switching between separate tools.",
+        "solution": "Built a React dashboard connected to backend services for audio quality analysis and text summarization.",
+        "keyFeatures": [
+          "Corpus record browsing/search/detail views",
+          "Audio quality analysis API (loudness, silence, noise, clipping, recommendation)",
+          "Summary service for Telugu/English retrieval + translation flow",
+          "Analytics and server health pages",
+          "Dashboard activity and integration workflows",
+          "Backend services deployed and reachable"
+        ],
+        "architectureSummary": "React SPA (Vite/Tailwind/Router/Axios/Recharts) talks to Corpus API and two FastAPI backends. Audio backend uses librosa/numpy/soundfile for metric extraction and scoring; summary backend uses retrieval + translation pipeline.",
+        "myRole": "Repository owner/integrator and major contributor. I created the project, authored 29/60 frontend commits, authored 100% of both backend repos, integrated audio-quality/upload flows, and refactored the app to use deployed Render services.",
+        "teamRole": "Team project (6 contributors). Akshara Vangari, Archana Siriki, Jagarapu Sindhuja (team lead per README), Chandradeep Jagarapu, and Meghana Vankadari contributed frontend features (summary, add-record, upload/docs, analytics, server health, audio page).",
+        "challengesAndSolutions": [
+          {
+            "challenge": "Integrating multiple services in a short sprint.",
+            "solution": "Split into three repos, used clear API contracts, and replaced local backend dependency with deployed services."
+          },
+          {
+            "challenge": "Making audio quality feedback actionable.",
+            "solution": "Implemented objective metrics and a weighted recommendation (`Accept/Review/Re-record`) with tests."
+          }
+        ],
+        "statusNote": "Team project with public source repositories.",
+        "limitations": [
+          "Frontend demo is not publicly deployed right now.",
+          "Some workflows are still being improved."
+        ],
+        "links": [
+          {
+            "label": "Frontend Repo",
+            "url": "https://github.com/BINGI-KEERTHANA/Corpus-Insight-Hub",
+            "type": "repo"
+          },
+          {
+            "label": "AI Summary Backend",
+            "url": "https://github.com/BINGI-KEERTHANA/ai-summary-backend",
+            "type": "repo"
+          },
+          {
+            "label": "Audio Quality Backend",
+            "url": "https://github.com/BINGI-KEERTHANA/audioquality-backend",
+            "type": "repo"
+          }
+        ],
+        "demoLinks": [
+          {
+            "label": "Audio Backend Health (service)",
+            "url": "https://audioquality-backend.onrender.com/health",
+            "type": "service"
+          }
+        ],
+        "highlights": [
+          "Contributions across frontend and backend services",
+          "Backend health endpoints"
+        ]
+      },
+      "publicVisibility": "public"
+    }
+  ],
+  "skills": [
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "Programming Languages",
+      "kind": "language",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Primary backend/scripting language across featured and supporting projects, backend services, and Swecha EHRS contributions.",
+      "relatedProjectIds": [
+        "corpus-insight-hub",
+        "exohabitai",
+        "iot-guardian",
+        "nirva",
+        "opentv-hub",
+        "vaanix"
+      ],
+      "relatedExperienceIds": [
+        "infosys-springboard-virtual-internship",
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "contribution-analytics-theme-and-time-logged",
+        "ehrs-analytics-dispensed-medicines",
+        "ehrs-next-patient-atomic-claim",
+        "ehrs-password-utils-security",
+        "ehrs-pharmacy-notification-tracking",
+        "ehrs-queue-realtime-redis-socketio",
+        "ehrs-sms-otp-safe-logging",
+        "ehrs-volunteer-registration-auth-hardening",
+        "internship-portal-mou-registry"
+      ],
+      "relatedCertificationIds": [
+        "infosys-springboard-virtual-internship-cert",
+        "skilltimate-ai-deep-learning-internship"
+      ],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "category": "Programming Languages",
+      "kind": "language",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Typed frontend and SPA development for ExoHabitAI-Vision, OpenTV Hub and Corpus Insight Hub.",
+      "relatedProjectIds": [
+        "corpus-insight-hub",
+        "exohabitai",
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "contribution-analytics-theme-and-time-logged",
+        "corpus-client-language-selection",
+        "corpus-client-read-speech-batch-fix",
+        "corpus-client-telugu-dialect",
+        "ehrs-frontend-socketio-jwt-auth"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "category": "Programming Languages",
+      "kind": "language",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Vanilla ES-module dashboard logic and browser/runtime behavior in IoT Guardian.",
+      "relatedProjectIds": [
+        "iot-guardian"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "category": "Programming Languages",
+      "kind": "language",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Native Android plugin/service implementation in OpenTV Hub (NSD discovery, launcher/catalogue plugins, VpnService DNS filter).",
+      "relatedProjectIds": [
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "category": "Programming Languages",
+      "kind": "language",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Native Android application development for Nirva, including launcher UI, services and safety workflows.",
+      "relatedProjectIds": [
+        "nirva"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "category": "Databases",
+      "kind": "technology",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Relational query/migration work used in EHRS PostgreSQL features and OpenTV Hub SQLite persistence patterns.",
+      "relatedProjectIds": [],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "contribution-analytics-theme-and-time-logged",
+        "ehrs-analytics-dispensed-medicines",
+        "ehrs-next-patient-atomic-claim",
+        "ehrs-pharmacy-notification-tracking",
+        "ehrs-queue-realtime-redis-socketio",
+        "ehrs-volunteer-registration-auth-hardening",
+        "internship-portal-mou-registry"
+      ],
+      "relatedCertificationIds": [
+        "nptel-dbms"
+      ],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "html-css",
+      "name": "HTML/CSS",
+      "category": "Web",
+      "kind": "technology",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Responsive UI implementation across IoT Guardian dashboard, OpenTV Hub, ExoHabitAI and Corpus Insight Hub.",
+      "relatedProjectIds": [
+        "iot-guardian",
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "corpus-client-language-selection",
+        "corpus-client-read-speech-batch-fix",
+        "corpus-client-telugu-dialect",
+        "ehrs-frontend-socketio-jwt-auth",
+        "internship-portal-mou-registry"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "category": "Frontend",
+      "kind": "framework",
+      "verificationStatus": "personally-demonstrated",
+      "description": "React SPA development for OpenTV Hub and Corpus Insight Hub (including personal commits) and React-adjacent frontend patterns.",
+      "relatedProjectIds": [
+        "corpus-insight-hub",
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "contribution-analytics-theme-and-time-logged",
+        "corpus-client-language-selection",
+        "corpus-client-read-speech-batch-fix",
+        "corpus-client-telugu-dialect",
+        "ehrs-frontend-socketio-jwt-auth"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "vite",
+      "name": "Vite",
+      "category": "Frontend",
+      "kind": "tool",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Modern frontend build tooling used in ExoHabitAI-Vision, OpenTV Hub and Corpus Insight Hub.",
+      "relatedProjectIds": [
+        "corpus-insight-hub",
+        "exohabitai",
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "tailwind-css",
+      "name": "Tailwind CSS",
+      "category": "Frontend",
+      "kind": "framework",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Utility-first styling in Corpus Insight Hub (Tailwind v4 via Vite plugin).",
+      "relatedProjectIds": [
+        "corpus-insight-hub"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "three-js",
+      "name": "Three.js",
+      "category": "Frontend",
+      "kind": "library",
+      "verificationStatus": "personally-demonstrated",
+      "description": "3D planet/scene visualization in ExoHabitAI-Vision with WebGL fallbacks and reduced-motion handling.",
+      "relatedProjectIds": [
+        "exohabitai"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "flask",
+      "name": "Flask",
+      "category": "Backend",
+      "kind": "framework",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Python API server for ExoHabitAI-Vision and Flask prototype in the shared disease-outbreak academic project.",
+      "relatedProjectIds": [
+        "exohabitai"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "fastapi",
+      "name": "FastAPI",
+      "category": "Backend",
+      "kind": "framework",
+      "verificationStatus": "personally-demonstrated",
+      "description": "API development for OpenTV Hub backend, Corpus Insight Hub backends and Swecha EHRS backend contributions.",
+      "relatedProjectIds": [
+        "corpus-insight-hub",
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "contribution-analytics-theme-and-time-logged",
+        "ehrs-analytics-dispensed-medicines",
+        "ehrs-next-patient-atomic-claim",
+        "ehrs-password-utils-security",
+        "ehrs-pharmacy-notification-tracking",
+        "ehrs-queue-realtime-redis-socketio",
+        "ehrs-sms-otp-safe-logging",
+        "ehrs-volunteer-registration-auth-hardening",
+        "internship-portal-mou-registry"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "rest-api-design",
+      "name": "REST API Design",
+      "category": "Backend",
+      "kind": "practice",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Designed/implemented JSON API endpoints, validation, auth/rate-limit patterns and service contracts across projects and Swecha contributions.",
+      "relatedProjectIds": [
+        "corpus-insight-hub",
+        "exohabitai",
+        "iot-guardian",
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "ehrs-analytics-dispensed-medicines",
+        "ehrs-next-patient-atomic-claim",
+        "ehrs-pharmacy-notification-tracking",
+        "ehrs-queue-realtime-redis-socketio",
+        "internship-portal-mou-registry"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "category": "Databases",
+      "kind": "technology",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Used in Swecha EHRS backend work (migrations, triggers/NOTIFY, queue/notification features) with authored code contributions in the team repository.",
+      "relatedProjectIds": [],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "ehrs-analytics-dispensed-medicines",
+        "ehrs-next-patient-atomic-claim",
+        "ehrs-pharmacy-notification-tracking",
+        "ehrs-queue-realtime-redis-socketio",
+        "ehrs-volunteer-registration-auth-hardening"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "category": "Databases",
+      "kind": "technology",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Local persistence in OpenTV Hub backend for catalogue/history/snapshot and validation records.",
+      "relatedProjectIds": [
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "sqlalchemy",
+      "name": "SQLAlchemy",
+      "category": "Backend",
+      "kind": "library",
+      "verificationStatus": "personally-demonstrated",
+      "description": "ORM/query/transaction usage in Swecha EHRS backend contributions (queue, notifications, analytics, auth-adjacent flows).",
+      "relatedProjectIds": [],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "ehrs-analytics-dispensed-medicines",
+        "ehrs-next-patient-atomic-claim",
+        "ehrs-pharmacy-notification-tracking",
+        "ehrs-queue-realtime-redis-socketio",
+        "ehrs-volunteer-registration-auth-hardening"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "alembic",
+      "name": "Alembic",
+      "category": "Backend",
+      "kind": "tool",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Database migration authoring/review in Swecha EHRS (notification table migration, migration graph/test fixes).",
+      "relatedProjectIds": [],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "ehrs-pharmacy-notification-tracking",
+        "ehrs-queue-realtime-redis-socketio"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "category": "Backend",
+      "kind": "technology",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Optional Redis AsyncRedisManager integration for multi-worker queue broadcasting in Swecha EHRS.",
+      "relatedProjectIds": [],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "ehrs-queue-realtime-redis-socketio"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "socket-io",
+      "name": "Socket.IO",
+      "category": "Backend",
+      "kind": "library",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Realtime queue events and JWT-authenticated restricted rooms in Swecha EHRS backend/frontend contributions.",
+      "relatedProjectIds": [],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "ehrs-frontend-socketio-jwt-auth",
+        "ehrs-queue-realtime-redis-socketio"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "jwt-auth",
+      "name": "JWT Authentication",
+      "category": "Security",
+      "kind": "practice",
+      "verificationStatus": "personally-demonstrated",
+      "description": "JWT-based auth flows in Swecha EHRS (Socket.IO room auth, auth-related backend work) and token-aware API handling.",
+      "relatedProjectIds": [],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "ehrs-frontend-socketio-jwt-auth",
+        "ehrs-password-utils-security"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "category": "Mobile",
+      "kind": "platform",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Native Android development for Nirva and OpenTV Hub (launchers, plugins, VpnService, package/system APIs).",
+      "relatedProjectIds": [
+        "nirva",
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "jetpack-compose",
+      "name": "Jetpack Compose",
+      "category": "Mobile",
+      "kind": "framework",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Compose/Material 3 UI for Nirva launcher and insight screens.",
+      "relatedProjectIds": [
+        "nirva"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "capacitor",
+      "name": "Capacitor",
+      "category": "Mobile",
+      "kind": "framework",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Packaged OpenTV Hub React/Vite UI as an Android application with native plugin bridge.",
+      "relatedProjectIds": [
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "adb",
+      "name": "ADB (Android Debug Bridge)",
+      "category": "Mobile",
+      "kind": "tool",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Host-side ADB integration in OpenTV Hub for wireless pairing, read-only audit, snapshot and validation and rollback workflows.",
+      "relatedProjectIds": [
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "dns-networking",
+      "name": "DNS / Networking",
+      "category": "Systems & Security",
+      "kind": "domain",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Implemented DNS packet handling/policy engines and network-aware controls in IoT Guardian, Nirva and OpenTV Hub.",
+      "relatedProjectIds": [
+        "iot-guardian",
+        "nirva",
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "application-security",
+      "name": "Application Security",
+      "category": "Systems & Security",
+      "kind": "practice",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Security hardening across projects: Origin/Referer checks, token auth, rate limits, safe logging/redaction, fail-closed workflows and scoped DNS controls.",
+      "relatedProjectIds": [
+        "exohabitai",
+        "iot-guardian",
+        "nirva",
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "ehrs-password-utils-security",
+        "ehrs-sms-otp-safe-logging",
+        "ehrs-volunteer-registration-auth-hardening"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "privacy-by-design",
+      "name": "Privacy-by-Design",
+      "category": "Systems & Security",
+      "kind": "practice",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Clearly labeled data-state modelling, local-only/explicit-consent controls, bounded data retention and transparent safety boundaries.",
+      "relatedProjectIds": [
+        "iot-guardian",
+        "nirva",
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "machine-learning",
+      "name": "Machine Learning",
+      "category": "AI / Data",
+      "kind": "domain",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Applied ML in ExoHabitAI (descriptive K-Means clustering",
+      "relatedProjectIds": [
+        "exohabitai"
+      ],
+      "relatedExperienceIds": [
+        "infosys-springboard-virtual-internship"
+      ],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [
+        "infosys-springboard-virtual-internship-cert",
+        "skilltimate-ai-deep-learning-internship"
+      ],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "numpy",
+      "name": "NumPy",
+      "category": "AI / Data",
+      "kind": "library",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Numerical processing in ExoHabitAI, VaaniX audio/synthesis flow, Corpus Insight Hub audio backend and learning notebooks.",
+      "relatedProjectIds": [
+        "corpus-insight-hub",
+        "exohabitai",
+        "vaanix"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "pandas",
+      "name": "pandas",
+      "category": "AI / Data",
+      "kind": "library",
+      "verificationStatus": "team-used",
+      "description": "Used in the shared disease-outbreak notebook/scripts for dataset loading and preprocessing",
+      "relatedProjectIds": [],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "matplotlib",
+      "name": "Matplotlib",
+      "category": "AI / Data",
+      "kind": "library",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Visual plotting in the lane-detection notebook and disease-outbreak notebook context (shared project).",
+      "relatedProjectIds": [],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "opencv",
+      "name": "OpenCV",
+      "category": "AI / Data",
+      "kind": "library",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Classical image processing in lane-detection notebook (Canny, Sobel, Laplacian, blur",
+      "relatedProjectIds": [],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "onnx-runtime",
+      "name": "ONNX Runtime",
+      "category": "AI / Data",
+      "kind": "library",
+      "verificationStatus": "personally-demonstrated",
+      "description": "CPU ONNX inference for VaaniX multi-graph Vachik Spanda TTS models.",
+      "relatedProjectIds": [
+        "vaanix"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "speech-synthesis",
+      "name": "Speech Synthesis / TTS",
+      "category": "AI / Data",
+      "kind": "domain",
+      "verificationStatus": "personally-demonstrated",
+      "description": "End-to-end text-to-speech pipeline implementation in VaaniX (tokenization/G2P, model inference, WAV output).",
+      "relatedProjectIds": [
+        "vaanix"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "indic-language-processing",
+      "name": "Indic Language Processing",
+      "category": "AI / Data",
+      "kind": "domain",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Telugu/Hindi/English language handling in VaaniX G2P/token mapping and multilingual UI/product context.",
+      "relatedProjectIds": [
+        "vaanix"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "audio-signal-analysis",
+      "name": "Audio Signal Analysis",
+      "category": "AI / Data",
+      "kind": "domain",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Audio quality backend for Corpus Insight Hub: WAV validation, loudness/silence/noise/clipping metrics and weighted scoring.",
+      "relatedProjectIds": [
+        "corpus-insight-hub"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "gradio",
+      "name": "Gradio",
+      "category": "AI / Data",
+      "kind": "framework",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Web UI for VaaniX TTS demo with request validation, audio playback/download and health endpoint integration.",
+      "relatedProjectIds": [
+        "vaanix"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "tensorflow-keras",
+      "name": "TensorFlow / Keras",
+      "category": "AI / Data",
+      "kind": "framework",
+      "verificationStatus": "team-used",
+      "description": "Used in shared disease-outbreak project notebook/scripts (CNN/model code authored in upstream repo)",
+      "relatedProjectIds": [],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "nltk",
+      "name": "NLTK",
+      "category": "AI / Data",
+      "kind": "library",
+      "verificationStatus": "team-used",
+      "description": "Text preprocessing (stopwords/stemming/lemmatization) appears in the shared disease-outbreak project",
+      "relatedProjectIds": [],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "data-provenance",
+      "name": "Data Provenance / Integrity",
+      "category": "Engineering Practices",
+      "kind": "practice",
+      "verificationStatus": "personally-demonstrated",
+      "description": "NASA archive provenance, fixed query/allowlist, SHA-256 snapshot validation and reproducible refresh workflow in ExoHabitAI.",
+      "relatedProjectIds": [
+        "exohabitai"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "containerization",
+      "name": "Containerization",
+      "category": "DevOps",
+      "kind": "practice",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Container packaging in ExoHabitAI (Containerfile) and VaaniX (Dockerfile) with runtime configuration.",
+      "relatedProjectIds": [
+        "exohabitai",
+        "vaanix"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "deployment-configuration",
+      "name": "Deployment Configuration",
+      "category": "DevOps",
+      "kind": "practice",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Render/Docker deployment config for VaaniX and Render-deployed Corpus Insight Hub backends (service wiring/env/CORS considerations).",
+      "relatedProjectIds": [
+        "corpus-insight-hub",
+        "vaanix"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "software-testing",
+      "name": "Software Testing",
+      "category": "Engineering Practices",
+      "kind": "practice",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Automated tests across projects and Swecha contributions (unittest, pytest, Vitest/testing-library, JUnit, integration/locust scripts).",
+      "relatedProjectIds": [
+        "corpus-insight-hub",
+        "exohabitai",
+        "iot-guardian",
+        "nirva",
+        "opentv-hub",
+        "vaanix"
+      ],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "contribution-analytics-theme-and-time-logged",
+        "corpus-client-language-selection",
+        "corpus-client-read-speech-batch-fix",
+        "ehrs-analytics-dispensed-medicines",
+        "ehrs-frontend-socketio-jwt-auth",
+        "ehrs-next-patient-atomic-claim",
+        "ehrs-password-utils-security",
+        "ehrs-pharmacy-notification-tracking",
+        "ehrs-queue-realtime-redis-socketio",
+        "ehrs-sms-otp-safe-logging",
+        "ehrs-volunteer-registration-auth-hardening",
+        "internship-portal-mou-registry"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "technical-documentation",
+      "name": "Technical Documentation",
+      "category": "Engineering Practices",
+      "kind": "practice",
+      "verificationStatus": "personally-demonstrated",
+      "description": "READMEs, architecture notes, API/methodology docs, limitations, test reports and release notes across projects and contributions.",
+      "relatedProjectIds": [
+        "corpus-insight-hub",
+        "exohabitai",
+        "iot-guardian",
+        "nirva",
+        "opentv-hub",
+        "vaanix"
+      ],
+      "relatedExperienceIds": [],
+      "relatedContributionIds": [
+        "graphics-devdays-poster",
+        "slides-cicd-presentation"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "git-github-gitlab",
+      "name": "Git / GitHub / GitLab",
+      "category": "Engineering Practices",
+      "kind": "tool",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Version control and collaborative workflows: commits, branches, pull requests, code review, issue linkage across GitHub and Swecha GitLab.",
+      "relatedProjectIds": [
+        "corpus-insight-hub"
+      ],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "internationalization",
+      "name": "Internationalization (i18n)",
+      "category": "Frontend",
+      "kind": "practice",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Multilingual UI/localization work in IoT Guardian (en/te/hi/ta/kn), Nirva (en/hi/te) and OpenTV Hub language scaffolding.",
+      "relatedProjectIds": [
+        "iot-guardian",
+        "nirva",
+        "opentv-hub"
+      ],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [
+        "corpus-client-language-selection",
+        "corpus-client-read-speech-batch-fix",
+        "corpus-client-telugu-dialect",
+        "ehrs-frontend-socketio-jwt-auth"
+      ],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "category": "Systems & Security",
+      "kind": "platform",
+      "verificationStatus": "personally-demonstrated",
+      "description": "Linux-based development and local system tooling used in ip neigh discovery in IoT Guardian, Linux runtime/testing workflows, and resume/Internship tools (Linux).",
+      "relatedProjectIds": [],
+      "relatedExperienceIds": [
+        "swecha-internship"
+      ],
+      "relatedContributionIds": [],
+      "relatedCertificationIds": [],
+      "displayInSkillsList": true,
+      "displayInGraph": true,
+      "summary": ""
+    }
+  ],
+  "mapping": {
+    "meta": {
+      "version": "1.0.0",
+      "phase": "phase-1",
+      "generatedAt": "2026-12-22",
+      "status": "curated",
+      "schema": "skill-project-mapping.v1",
+      "notes": []
+    },
+    "links": [
+      {
+        "skillId": "python",
+        "targetType": "project",
+        "targetId": "exohabitai",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "flask",
+        "targetType": "project",
+        "targetId": "exohabitai",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "rest-api-design",
+        "targetType": "project",
+        "targetId": "exohabitai",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "typescript",
+        "targetType": "project",
+        "targetId": "exohabitai",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "vite",
+        "targetType": "project",
+        "targetId": "exohabitai",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "three-js",
+        "targetType": "project",
+        "targetId": "exohabitai",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "machine-learning",
+        "targetType": "project",
+        "targetId": "exohabitai",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "numpy",
+        "targetType": "project",
+        "targetId": "exohabitai",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "data-provenance",
+        "targetType": "project",
+        "targetId": "exohabitai",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "containerization",
+        "targetType": "project",
+        "targetId": "exohabitai",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "project",
+        "targetId": "exohabitai",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "technical-documentation",
+        "targetType": "project",
+        "targetId": "exohabitai",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "application-security",
+        "targetType": "project",
+        "targetId": "exohabitai",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "python",
+        "targetType": "project",
+        "targetId": "iot-guardian",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "javascript",
+        "targetType": "project",
+        "targetId": "iot-guardian",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "html-css",
+        "targetType": "project",
+        "targetId": "iot-guardian",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "rest-api-design",
+        "targetType": "project",
+        "targetId": "iot-guardian",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "dns-networking",
+        "targetType": "project",
+        "targetId": "iot-guardian",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "application-security",
+        "targetType": "project",
+        "targetId": "iot-guardian",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "privacy-by-design",
+        "targetType": "project",
+        "targetId": "iot-guardian",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "internationalization",
+        "targetType": "project",
+        "targetId": "iot-guardian",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "project",
+        "targetId": "iot-guardian",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "technical-documentation",
+        "targetType": "project",
+        "targetId": "iot-guardian",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "kotlin",
+        "targetType": "project",
+        "targetId": "nirva",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "android",
+        "targetType": "project",
+        "targetId": "nirva",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "jetpack-compose",
+        "targetType": "project",
+        "targetId": "nirva",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "python",
+        "targetType": "project",
+        "targetId": "nirva",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "dns-networking",
+        "targetType": "project",
+        "targetId": "nirva",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "privacy-by-design",
+        "targetType": "project",
+        "targetId": "nirva",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "application-security",
+        "targetType": "project",
+        "targetId": "nirva",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "internationalization",
+        "targetType": "project",
+        "targetId": "nirva",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "project",
+        "targetId": "nirva",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "technical-documentation",
+        "targetType": "project",
+        "targetId": "nirva",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "react",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "typescript",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "vite",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "html-css",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "capacitor",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "java",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "android",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "python",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "fastapi",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sqlite",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "rest-api-design",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "adb",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "dns-networking",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "internationalization",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "application-security",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "privacy-by-design",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "technical-documentation",
+        "targetType": "project",
+        "targetId": "opentv-hub",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "python",
+        "targetType": "project",
+        "targetId": "vaanix",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "onnx-runtime",
+        "targetType": "project",
+        "targetId": "vaanix",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "gradio",
+        "targetType": "project",
+        "targetId": "vaanix",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "speech-synthesis",
+        "targetType": "project",
+        "targetId": "vaanix",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "indic-language-processing",
+        "targetType": "project",
+        "targetId": "vaanix",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "numpy",
+        "targetType": "project",
+        "targetId": "vaanix",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "containerization",
+        "targetType": "project",
+        "targetId": "vaanix",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "deployment-configuration",
+        "targetType": "project",
+        "targetId": "vaanix",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "project",
+        "targetId": "vaanix",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "technical-documentation",
+        "targetType": "project",
+        "targetId": "vaanix",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "react",
+        "targetType": "project",
+        "targetId": "corpus-insight-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "typescript",
+        "targetType": "project",
+        "targetId": "corpus-insight-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "vite",
+        "targetType": "project",
+        "targetId": "corpus-insight-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "tailwind-css",
+        "targetType": "project",
+        "targetId": "corpus-insight-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "python",
+        "targetType": "project",
+        "targetId": "corpus-insight-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "fastapi",
+        "targetType": "project",
+        "targetId": "corpus-insight-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "rest-api-design",
+        "targetType": "project",
+        "targetId": "corpus-insight-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "numpy",
+        "targetType": "project",
+        "targetId": "corpus-insight-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "audio-signal-analysis",
+        "targetType": "project",
+        "targetId": "corpus-insight-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "deployment-configuration",
+        "targetType": "project",
+        "targetId": "corpus-insight-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "git-github-gitlab",
+        "targetType": "project",
+        "targetId": "corpus-insight-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "project",
+        "targetId": "corpus-insight-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "technical-documentation",
+        "targetType": "project",
+        "targetId": "corpus-insight-hub",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "python",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "fastapi",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "rest-api-design",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "postgresql",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sql",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sqlalchemy",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "alembic",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "redis",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "socket-io",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "jwt-auth",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "react",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "typescript",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "html-css",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "git-github-gitlab",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "application-security",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "linux",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "internationalization",
+        "targetType": "experience",
+        "targetId": "swecha-internship",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "python",
+        "targetType": "experience",
+        "targetId": "infosys-springboard-virtual-internship",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "machine-learning",
+        "targetType": "experience",
+        "targetId": "infosys-springboard-virtual-internship",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "python",
+        "targetType": "contribution",
+        "targetId": "ehrs-queue-realtime-redis-socketio",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "fastapi",
+        "targetType": "contribution",
+        "targetId": "ehrs-queue-realtime-redis-socketio",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "postgresql",
+        "targetType": "contribution",
+        "targetId": "ehrs-queue-realtime-redis-socketio",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sql",
+        "targetType": "contribution",
+        "targetId": "ehrs-queue-realtime-redis-socketio",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sqlalchemy",
+        "targetType": "contribution",
+        "targetId": "ehrs-queue-realtime-redis-socketio",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "alembic",
+        "targetType": "contribution",
+        "targetId": "ehrs-queue-realtime-redis-socketio",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "redis",
+        "targetType": "contribution",
+        "targetId": "ehrs-queue-realtime-redis-socketio",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "socket-io",
+        "targetType": "contribution",
+        "targetId": "ehrs-queue-realtime-redis-socketio",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "contribution",
+        "targetId": "ehrs-queue-realtime-redis-socketio",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "rest-api-design",
+        "targetType": "contribution",
+        "targetId": "ehrs-queue-realtime-redis-socketio",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "react",
+        "targetType": "contribution",
+        "targetId": "ehrs-frontend-socketio-jwt-auth",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "typescript",
+        "targetType": "contribution",
+        "targetId": "ehrs-frontend-socketio-jwt-auth",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "socket-io",
+        "targetType": "contribution",
+        "targetId": "ehrs-frontend-socketio-jwt-auth",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "jwt-auth",
+        "targetType": "contribution",
+        "targetId": "ehrs-frontend-socketio-jwt-auth",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "contribution",
+        "targetId": "ehrs-frontend-socketio-jwt-auth",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "html-css",
+        "targetType": "contribution",
+        "targetId": "ehrs-frontend-socketio-jwt-auth",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "internationalization",
+        "targetType": "contribution",
+        "targetId": "ehrs-frontend-socketio-jwt-auth",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "python",
+        "targetType": "contribution",
+        "targetId": "ehrs-password-utils-security",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "fastapi",
+        "targetType": "contribution",
+        "targetId": "ehrs-password-utils-security",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "application-security",
+        "targetType": "contribution",
+        "targetId": "ehrs-password-utils-security",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "contribution",
+        "targetId": "ehrs-password-utils-security",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "jwt-auth",
+        "targetType": "contribution",
+        "targetId": "ehrs-password-utils-security",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "python",
+        "targetType": "contribution",
+        "targetId": "ehrs-pharmacy-notification-tracking",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "fastapi",
+        "targetType": "contribution",
+        "targetId": "ehrs-pharmacy-notification-tracking",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "postgresql",
+        "targetType": "contribution",
+        "targetId": "ehrs-pharmacy-notification-tracking",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sql",
+        "targetType": "contribution",
+        "targetId": "ehrs-pharmacy-notification-tracking",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sqlalchemy",
+        "targetType": "contribution",
+        "targetId": "ehrs-pharmacy-notification-tracking",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "alembic",
+        "targetType": "contribution",
+        "targetId": "ehrs-pharmacy-notification-tracking",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "rest-api-design",
+        "targetType": "contribution",
+        "targetId": "ehrs-pharmacy-notification-tracking",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "contribution",
+        "targetId": "ehrs-pharmacy-notification-tracking",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "python",
+        "targetType": "contribution",
+        "targetId": "ehrs-next-patient-atomic-claim",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "fastapi",
+        "targetType": "contribution",
+        "targetId": "ehrs-next-patient-atomic-claim",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "postgresql",
+        "targetType": "contribution",
+        "targetId": "ehrs-next-patient-atomic-claim",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sql",
+        "targetType": "contribution",
+        "targetId": "ehrs-next-patient-atomic-claim",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sqlalchemy",
+        "targetType": "contribution",
+        "targetId": "ehrs-next-patient-atomic-claim",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "rest-api-design",
+        "targetType": "contribution",
+        "targetId": "ehrs-next-patient-atomic-claim",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "contribution",
+        "targetId": "ehrs-next-patient-atomic-claim",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "python",
+        "targetType": "contribution",
+        "targetId": "ehrs-analytics-dispensed-medicines",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "fastapi",
+        "targetType": "contribution",
+        "targetId": "ehrs-analytics-dispensed-medicines",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "postgresql",
+        "targetType": "contribution",
+        "targetId": "ehrs-analytics-dispensed-medicines",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sql",
+        "targetType": "contribution",
+        "targetId": "ehrs-analytics-dispensed-medicines",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sqlalchemy",
+        "targetType": "contribution",
+        "targetId": "ehrs-analytics-dispensed-medicines",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "rest-api-design",
+        "targetType": "contribution",
+        "targetId": "ehrs-analytics-dispensed-medicines",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "contribution",
+        "targetId": "ehrs-analytics-dispensed-medicines",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "python",
+        "targetType": "contribution",
+        "targetId": "ehrs-volunteer-registration-auth-hardening",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "fastapi",
+        "targetType": "contribution",
+        "targetId": "ehrs-volunteer-registration-auth-hardening",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "postgresql",
+        "targetType": "contribution",
+        "targetId": "ehrs-volunteer-registration-auth-hardening",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sql",
+        "targetType": "contribution",
+        "targetId": "ehrs-volunteer-registration-auth-hardening",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sqlalchemy",
+        "targetType": "contribution",
+        "targetId": "ehrs-volunteer-registration-auth-hardening",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "application-security",
+        "targetType": "contribution",
+        "targetId": "ehrs-volunteer-registration-auth-hardening",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "contribution",
+        "targetId": "ehrs-volunteer-registration-auth-hardening",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "python",
+        "targetType": "contribution",
+        "targetId": "ehrs-sms-otp-safe-logging",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "fastapi",
+        "targetType": "contribution",
+        "targetId": "ehrs-sms-otp-safe-logging",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "application-security",
+        "targetType": "contribution",
+        "targetId": "ehrs-sms-otp-safe-logging",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "contribution",
+        "targetId": "ehrs-sms-otp-safe-logging",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "react",
+        "targetType": "contribution",
+        "targetId": "corpus-client-read-speech-batch-fix",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "typescript",
+        "targetType": "contribution",
+        "targetId": "corpus-client-read-speech-batch-fix",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "contribution",
+        "targetId": "corpus-client-read-speech-batch-fix",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "internationalization",
+        "targetType": "contribution",
+        "targetId": "corpus-client-read-speech-batch-fix",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "html-css",
+        "targetType": "contribution",
+        "targetId": "corpus-client-read-speech-batch-fix",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "react",
+        "targetType": "contribution",
+        "targetId": "corpus-client-telugu-dialect",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "typescript",
+        "targetType": "contribution",
+        "targetId": "corpus-client-telugu-dialect",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "internationalization",
+        "targetType": "contribution",
+        "targetId": "corpus-client-telugu-dialect",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "html-css",
+        "targetType": "contribution",
+        "targetId": "corpus-client-telugu-dialect",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "react",
+        "targetType": "contribution",
+        "targetId": "corpus-client-language-selection",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "typescript",
+        "targetType": "contribution",
+        "targetId": "corpus-client-language-selection",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "internationalization",
+        "targetType": "contribution",
+        "targetId": "corpus-client-language-selection",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "contribution",
+        "targetId": "corpus-client-language-selection",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "html-css",
+        "targetType": "contribution",
+        "targetId": "corpus-client-language-selection",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "technical-documentation",
+        "targetType": "contribution",
+        "targetId": "graphics-devdays-poster",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "python",
+        "targetType": "contribution",
+        "targetId": "internship-portal-mou-registry",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "fastapi",
+        "targetType": "contribution",
+        "targetId": "internship-portal-mou-registry",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sql",
+        "targetType": "contribution",
+        "targetId": "internship-portal-mou-registry",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "contribution",
+        "targetId": "internship-portal-mou-registry",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "html-css",
+        "targetType": "contribution",
+        "targetId": "internship-portal-mou-registry",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "rest-api-design",
+        "targetType": "contribution",
+        "targetId": "internship-portal-mou-registry",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "react",
+        "targetType": "contribution",
+        "targetId": "contribution-analytics-theme-and-time-logged",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "typescript",
+        "targetType": "contribution",
+        "targetId": "contribution-analytics-theme-and-time-logged",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "python",
+        "targetType": "contribution",
+        "targetId": "contribution-analytics-theme-and-time-logged",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "fastapi",
+        "targetType": "contribution",
+        "targetId": "contribution-analytics-theme-and-time-logged",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sql",
+        "targetType": "contribution",
+        "targetId": "contribution-analytics-theme-and-time-logged",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "software-testing",
+        "targetType": "contribution",
+        "targetId": "contribution-analytics-theme-and-time-logged",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "technical-documentation",
+        "targetType": "contribution",
+        "targetId": "slides-cicd-presentation",
+        "relationship": "primary"
+      },
+      {
+        "skillId": "sql",
+        "targetType": "certification",
+        "targetId": "nptel-dbms",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "python",
+        "targetType": "certification",
+        "targetId": "skilltimate-ai-deep-learning-internship",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "machine-learning",
+        "targetType": "certification",
+        "targetId": "skilltimate-ai-deep-learning-internship",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "python",
+        "targetType": "certification",
+        "targetId": "infosys-springboard-virtual-internship-cert",
+        "relationship": "supporting"
+      },
+      {
+        "skillId": "machine-learning",
+        "targetType": "certification",
+        "targetId": "infosys-springboard-virtual-internship-cert",
+        "relationship": "supporting"
+      }
+    ],
+    "indexes": {
+      "bySkill": [
+        {
+          "skillId": "adb",
+          "projectIds": [
+            "opentv-hub"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "alembic",
+          "projectIds": [],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "ehrs-pharmacy-notification-tracking",
+            "ehrs-queue-realtime-redis-socketio"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "android",
+          "projectIds": [
+            "nirva",
+            "opentv-hub"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "application-security",
+          "projectIds": [
+            "exohabitai",
+            "iot-guardian",
+            "nirva",
+            "opentv-hub"
+          ],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "ehrs-password-utils-security",
+            "ehrs-sms-otp-safe-logging",
+            "ehrs-volunteer-registration-auth-hardening"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "audio-signal-analysis",
+          "projectIds": [
+            "corpus-insight-hub"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "capacitor",
+          "projectIds": [
+            "opentv-hub"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "containerization",
+          "projectIds": [
+            "exohabitai",
+            "vaanix"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "data-provenance",
+          "projectIds": [
+            "exohabitai"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "deployment-configuration",
+          "projectIds": [
+            "corpus-insight-hub",
+            "vaanix"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "dns-networking",
+          "projectIds": [
+            "iot-guardian",
+            "nirva",
+            "opentv-hub"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "fastapi",
+          "projectIds": [
+            "corpus-insight-hub",
+            "opentv-hub"
+          ],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "contribution-analytics-theme-and-time-logged",
+            "ehrs-analytics-dispensed-medicines",
+            "ehrs-next-patient-atomic-claim",
+            "ehrs-password-utils-security",
+            "ehrs-pharmacy-notification-tracking",
+            "ehrs-queue-realtime-redis-socketio",
+            "ehrs-sms-otp-safe-logging",
+            "ehrs-volunteer-registration-auth-hardening",
+            "internship-portal-mou-registry"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "flask",
+          "projectIds": [
+            "exohabitai"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "git-github-gitlab",
+          "projectIds": [
+            "corpus-insight-hub"
+          ],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "gradio",
+          "projectIds": [
+            "vaanix"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "html-css",
+          "projectIds": [
+            "iot-guardian",
+            "opentv-hub"
+          ],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "corpus-client-language-selection",
+            "corpus-client-read-speech-batch-fix",
+            "corpus-client-telugu-dialect",
+            "ehrs-frontend-socketio-jwt-auth",
+            "internship-portal-mou-registry"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "indic-language-processing",
+          "projectIds": [
+            "vaanix"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "internationalization",
+          "projectIds": [
+            "iot-guardian",
+            "nirva",
+            "opentv-hub"
+          ],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "corpus-client-language-selection",
+            "corpus-client-read-speech-batch-fix",
+            "corpus-client-telugu-dialect",
+            "ehrs-frontend-socketio-jwt-auth"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "java",
+          "projectIds": [
+            "opentv-hub"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "javascript",
+          "projectIds": [
+            "iot-guardian"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "jetpack-compose",
+          "projectIds": [
+            "nirva"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "jwt-auth",
+          "projectIds": [],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "ehrs-frontend-socketio-jwt-auth",
+            "ehrs-password-utils-security"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "kotlin",
+          "projectIds": [
+            "nirva"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "linux",
+          "projectIds": [],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "machine-learning",
+          "projectIds": [
+            "exohabitai"
+          ],
+          "experienceIds": [
+            "infosys-springboard-virtual-internship"
+          ],
+          "contributionIds": [],
+          "certificationIds": [
+            "infosys-springboard-virtual-internship-cert",
+            "skilltimate-ai-deep-learning-internship"
+          ]
+        },
+        {
+          "skillId": "matplotlib",
+          "projectIds": [],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "nltk",
+          "projectIds": [],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "numpy",
+          "projectIds": [
+            "corpus-insight-hub",
+            "exohabitai",
+            "vaanix"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "onnx-runtime",
+          "projectIds": [
+            "vaanix"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "opencv",
+          "projectIds": [],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "pandas",
+          "projectIds": [],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "postgresql",
+          "projectIds": [],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "ehrs-analytics-dispensed-medicines",
+            "ehrs-next-patient-atomic-claim",
+            "ehrs-pharmacy-notification-tracking",
+            "ehrs-queue-realtime-redis-socketio",
+            "ehrs-volunteer-registration-auth-hardening"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "privacy-by-design",
+          "projectIds": [
+            "iot-guardian",
+            "nirva",
+            "opentv-hub"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "python",
+          "projectIds": [
+            "corpus-insight-hub",
+            "exohabitai",
+            "iot-guardian",
+            "nirva",
+            "opentv-hub",
+            "vaanix"
+          ],
+          "experienceIds": [
+            "infosys-springboard-virtual-internship",
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "contribution-analytics-theme-and-time-logged",
+            "ehrs-analytics-dispensed-medicines",
+            "ehrs-next-patient-atomic-claim",
+            "ehrs-password-utils-security",
+            "ehrs-pharmacy-notification-tracking",
+            "ehrs-queue-realtime-redis-socketio",
+            "ehrs-sms-otp-safe-logging",
+            "ehrs-volunteer-registration-auth-hardening",
+            "internship-portal-mou-registry"
+          ],
+          "certificationIds": [
+            "infosys-springboard-virtual-internship-cert",
+            "skilltimate-ai-deep-learning-internship"
+          ]
+        },
+        {
+          "skillId": "react",
+          "projectIds": [
+            "corpus-insight-hub",
+            "opentv-hub"
+          ],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "contribution-analytics-theme-and-time-logged",
+            "corpus-client-language-selection",
+            "corpus-client-read-speech-batch-fix",
+            "corpus-client-telugu-dialect",
+            "ehrs-frontend-socketio-jwt-auth"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "redis",
+          "projectIds": [],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "ehrs-queue-realtime-redis-socketio"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "rest-api-design",
+          "projectIds": [
+            "corpus-insight-hub",
+            "exohabitai",
+            "iot-guardian",
+            "opentv-hub"
+          ],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "ehrs-analytics-dispensed-medicines",
+            "ehrs-next-patient-atomic-claim",
+            "ehrs-pharmacy-notification-tracking",
+            "ehrs-queue-realtime-redis-socketio",
+            "internship-portal-mou-registry"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "socket-io",
+          "projectIds": [],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "ehrs-frontend-socketio-jwt-auth",
+            "ehrs-queue-realtime-redis-socketio"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "software-testing",
+          "projectIds": [
+            "corpus-insight-hub",
+            "exohabitai",
+            "iot-guardian",
+            "nirva",
+            "opentv-hub",
+            "vaanix"
+          ],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "contribution-analytics-theme-and-time-logged",
+            "corpus-client-language-selection",
+            "corpus-client-read-speech-batch-fix",
+            "ehrs-analytics-dispensed-medicines",
+            "ehrs-frontend-socketio-jwt-auth",
+            "ehrs-next-patient-atomic-claim",
+            "ehrs-password-utils-security",
+            "ehrs-pharmacy-notification-tracking",
+            "ehrs-queue-realtime-redis-socketio",
+            "ehrs-sms-otp-safe-logging",
+            "ehrs-volunteer-registration-auth-hardening",
+            "internship-portal-mou-registry"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "speech-synthesis",
+          "projectIds": [
+            "vaanix"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "sql",
+          "projectIds": [],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "contribution-analytics-theme-and-time-logged",
+            "ehrs-analytics-dispensed-medicines",
+            "ehrs-next-patient-atomic-claim",
+            "ehrs-pharmacy-notification-tracking",
+            "ehrs-queue-realtime-redis-socketio",
+            "ehrs-volunteer-registration-auth-hardening",
+            "internship-portal-mou-registry"
+          ],
+          "certificationIds": [
+            "nptel-dbms"
+          ]
+        },
+        {
+          "skillId": "sqlalchemy",
+          "projectIds": [],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "ehrs-analytics-dispensed-medicines",
+            "ehrs-next-patient-atomic-claim",
+            "ehrs-pharmacy-notification-tracking",
+            "ehrs-queue-realtime-redis-socketio",
+            "ehrs-volunteer-registration-auth-hardening"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "sqlite",
+          "projectIds": [
+            "opentv-hub"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "tailwind-css",
+          "projectIds": [
+            "corpus-insight-hub"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "technical-documentation",
+          "projectIds": [
+            "corpus-insight-hub",
+            "exohabitai",
+            "iot-guardian",
+            "nirva",
+            "opentv-hub",
+            "vaanix"
+          ],
+          "experienceIds": [],
+          "contributionIds": [
+            "graphics-devdays-poster",
+            "slides-cicd-presentation"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "tensorflow-keras",
+          "projectIds": [],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "three-js",
+          "projectIds": [
+            "exohabitai"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        },
+        {
+          "skillId": "typescript",
+          "projectIds": [
+            "corpus-insight-hub",
+            "exohabitai",
+            "opentv-hub"
+          ],
+          "experienceIds": [
+            "swecha-internship"
+          ],
+          "contributionIds": [
+            "contribution-analytics-theme-and-time-logged",
+            "corpus-client-language-selection",
+            "corpus-client-read-speech-batch-fix",
+            "corpus-client-telugu-dialect",
+            "ehrs-frontend-socketio-jwt-auth"
+          ],
+          "certificationIds": []
+        },
+        {
+          "skillId": "vite",
+          "projectIds": [
+            "corpus-insight-hub",
+            "exohabitai",
+            "opentv-hub"
+          ],
+          "experienceIds": [],
+          "contributionIds": [],
+          "certificationIds": []
+        }
+      ],
+      "byProject": [
+        {
+          "projectId": "corpus-insight-hub",
+          "skillIds": [
+            "audio-signal-analysis",
+            "deployment-configuration",
+            "fastapi",
+            "git-github-gitlab",
+            "numpy",
+            "python",
+            "react",
+            "rest-api-design",
+            "software-testing",
+            "tailwind-css",
+            "technical-documentation",
+            "typescript",
+            "vite"
+          ]
+        },
+        {
+          "projectId": "exohabitai",
+          "skillIds": [
+            "application-security",
+            "containerization",
+            "data-provenance",
+            "flask",
+            "machine-learning",
+            "numpy",
+            "python",
+            "rest-api-design",
+            "software-testing",
+            "technical-documentation",
+            "three-js",
+            "typescript",
+            "vite"
+          ]
+        },
+        {
+          "projectId": "iot-guardian",
+          "skillIds": [
+            "application-security",
+            "dns-networking",
+            "html-css",
+            "internationalization",
+            "javascript",
+            "privacy-by-design",
+            "python",
+            "rest-api-design",
+            "software-testing",
+            "technical-documentation"
+          ]
+        },
+        {
+          "projectId": "nirva",
+          "skillIds": [
+            "android",
+            "application-security",
+            "dns-networking",
+            "internationalization",
+            "jetpack-compose",
+            "kotlin",
+            "privacy-by-design",
+            "python",
+            "software-testing",
+            "technical-documentation"
+          ]
+        },
+        {
+          "projectId": "opentv-hub",
+          "skillIds": [
+            "adb",
+            "android",
+            "application-security",
+            "capacitor",
+            "dns-networking",
+            "fastapi",
+            "html-css",
+            "internationalization",
+            "java",
+            "privacy-by-design",
+            "python",
+            "react",
+            "rest-api-design",
+            "software-testing",
+            "sqlite",
+            "technical-documentation",
+            "typescript",
+            "vite"
+          ]
+        },
+        {
+          "projectId": "vaanix",
+          "skillIds": [
+            "containerization",
+            "deployment-configuration",
+            "gradio",
+            "indic-language-processing",
+            "numpy",
+            "onnx-runtime",
+            "python",
+            "software-testing",
+            "speech-synthesis",
+            "technical-documentation"
+          ]
+        }
+      ],
+      "byExperience": [
+        {
+          "experienceId": "infosys-springboard-virtual-internship",
+          "skillIds": [
+            "machine-learning",
+            "python"
+          ]
+        },
+        {
+          "experienceId": "swecha-internship",
+          "skillIds": [
+            "alembic",
+            "application-security",
+            "fastapi",
+            "git-github-gitlab",
+            "html-css",
+            "internationalization",
+            "jwt-auth",
+            "linux",
+            "postgresql",
+            "python",
+            "react",
+            "redis",
+            "rest-api-design",
+            "socket-io",
+            "software-testing",
+            "sql",
+            "sqlalchemy",
+            "typescript"
+          ]
+        }
+      ],
+      "byContribution": [
+        {
+          "contributionId": "contribution-analytics-theme-and-time-logged",
+          "skillIds": [
+            "fastapi",
+            "python",
+            "react",
+            "software-testing",
+            "sql",
+            "typescript"
+          ]
+        },
+        {
+          "contributionId": "corpus-client-language-selection",
+          "skillIds": [
+            "html-css",
+            "internationalization",
+            "react",
+            "software-testing",
+            "typescript"
+          ]
+        },
+        {
+          "contributionId": "corpus-client-read-speech-batch-fix",
+          "skillIds": [
+            "html-css",
+            "internationalization",
+            "react",
+            "software-testing",
+            "typescript"
+          ]
+        },
+        {
+          "contributionId": "corpus-client-telugu-dialect",
+          "skillIds": [
+            "html-css",
+            "internationalization",
+            "react",
+            "typescript"
+          ]
+        },
+        {
+          "contributionId": "ehrs-analytics-dispensed-medicines",
+          "skillIds": [
+            "fastapi",
+            "postgresql",
+            "python",
+            "rest-api-design",
+            "software-testing",
+            "sql",
+            "sqlalchemy"
+          ]
+        },
+        {
+          "contributionId": "ehrs-frontend-socketio-jwt-auth",
+          "skillIds": [
+            "html-css",
+            "internationalization",
+            "jwt-auth",
+            "react",
+            "socket-io",
+            "software-testing",
+            "typescript"
+          ]
+        },
+        {
+          "contributionId": "ehrs-next-patient-atomic-claim",
+          "skillIds": [
+            "fastapi",
+            "postgresql",
+            "python",
+            "rest-api-design",
+            "software-testing",
+            "sql",
+            "sqlalchemy"
+          ]
+        },
+        {
+          "contributionId": "ehrs-password-utils-security",
+          "skillIds": [
+            "application-security",
+            "fastapi",
+            "jwt-auth",
+            "python",
+            "software-testing"
+          ]
+        },
+        {
+          "contributionId": "ehrs-pharmacy-notification-tracking",
+          "skillIds": [
+            "alembic",
+            "fastapi",
+            "postgresql",
+            "python",
+            "rest-api-design",
+            "software-testing",
+            "sql",
+            "sqlalchemy"
+          ]
+        },
+        {
+          "contributionId": "ehrs-queue-realtime-redis-socketio",
+          "skillIds": [
+            "alembic",
+            "fastapi",
+            "postgresql",
+            "python",
+            "redis",
+            "rest-api-design",
+            "socket-io",
+            "software-testing",
+            "sql",
+            "sqlalchemy"
+          ]
+        },
+        {
+          "contributionId": "ehrs-sms-otp-safe-logging",
+          "skillIds": [
+            "application-security",
+            "fastapi",
+            "python",
+            "software-testing"
+          ]
+        },
+        {
+          "contributionId": "ehrs-volunteer-registration-auth-hardening",
+          "skillIds": [
+            "application-security",
+            "fastapi",
+            "postgresql",
+            "python",
+            "software-testing",
+            "sql",
+            "sqlalchemy"
+          ]
+        },
+        {
+          "contributionId": "graphics-devdays-poster",
+          "skillIds": [
+            "technical-documentation"
+          ]
+        },
+        {
+          "contributionId": "internship-portal-mou-registry",
+          "skillIds": [
+            "fastapi",
+            "html-css",
+            "python",
+            "rest-api-design",
+            "software-testing",
+            "sql"
+          ]
+        },
+        {
+          "contributionId": "slides-cicd-presentation",
+          "skillIds": [
+            "technical-documentation"
+          ]
+        },
+        {
+          "contributionId": "swecha-cli-local-wip",
+          "skillIds": []
+        }
+      ],
+      "byCertification": [
+        {
+          "certificationId": "infosys-springboard-virtual-internship-cert",
+          "skillIds": [
+            "machine-learning",
+            "python"
+          ]
+        },
+        {
+          "certificationId": "microsoft-azure-ai-fundamentals-ai900",
+          "skillIds": []
+        },
+        {
+          "certificationId": "nptel-dbms",
+          "skillIds": [
+            "sql"
+          ]
+        },
+        {
+          "certificationId": "python-programming-certification",
+          "skillIds": []
+        },
+        {
+          "certificationId": "skilltimate-ai-deep-learning-internship",
+          "skillIds": [
+            "machine-learning",
+            "python"
+          ]
+        }
+      ]
+    }
+  },
+  "experience": {
+    "presentation": [
+      {
+        "id": "swecha-internship",
+        "role": "Software Developer Intern",
+        "organization": "Swecha Telangana",
+        "period": "July 2026 – Present",
+        "summary": "Contributing to open-source software through full-stack development, software engineering, security improvements and collaborative problem-solving.",
+        "highlights": [
+          "Developed backend and frontend features for Swecha open-source products using Python, FastAPI, React and TypeScript.",
+          "Improved security, reliability and performance across health and corpus platform services.",
+          "Collaborated through code reviews, testing and Git-based workflows with cross-team contributors."
+        ],
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "React",
+          "TypeScript",
+          "PostgreSQL",
+          "Redis",
+          "Socket.IO"
+        ],
+        "ownershipNote": "Contributions made as part of Swecha Telangana team projects.",
+        "relatedProjectIds": [],
+        "links": []
+      },
+      {
+        "id": "infosys-springboard-virtual-internship",
+        "role": "Machine Learning Intern",
+        "organization": "Infosys Springboard",
+        "period": "December 2025 – February 2026",
+        "summary": "Worked on machine learning, data analysis and predictive modeling through an exoplanet habitability analysis project, gaining practical experience in scientific data processing and applied artificial intelligence.",
+        "highlights": [
+          "Applied machine learning and data analysis techniques to an exoplanet habitability analysis project.",
+          "Performed scientific data processing and predictive modeling using Python.",
+          "Gained practical experience in applied artificial intelligence through project-based development."
+        ],
+        "technologies": [
+          "Python",
+          "Machine Learning",
+          "Data Analysis"
+        ],
+        "ownershipNote": "",
+        "relatedProjectIds": [
+          "exohabitai"
+        ],
+        "links": [
+          {
+            "label": "ExoHabitAI-Vision",
+            "url": "https://github.com/BINGI-KEERTHANA/ExoHabitAI-Vision"
+          }
+        ]
+      }
+    ],
+    "openSourceContributions": [
+      {
+        "id": "ehrs-queue-realtime-redis-socketio",
+        "experienceId": "swecha-internship",
+        "projectGroup": "EHRS (Swecha)",
+        "title": "Realtime queue notifications, Redis broadcasting and SocketIO security",
+        "summary": "Implemented/iterated queue realtime backend work: PostgreSQL NOTIFY triggers, DB session/broadcast-after-commit handling, optional Redis AsyncRedisManager, restricted-room authorization and broadcast filtering, plus Locust stress script.",
+        "links": [
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/healthcare/medical-camp/ehrs-fastapi/-/merge_requests/290",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "alembic",
+          "fastapi",
+          "postgresql",
+          "python",
+          "redis",
+          "rest-api-design",
+          "socket-io",
+          "software-testing",
+          "sql",
+          "sqlalchemy"
+        ]
+      },
+      {
+        "id": "ehrs-frontend-socketio-jwt-auth",
+        "experienceId": "swecha-internship",
+        "projectGroup": "EHRS (Swecha)",
+        "title": "Frontend Socket.IO JWT auth for restricted queue rooms",
+        "summary": "Added Socket.IO auth token handling, expiry/logout/token-replacement behavior, stale-event guards, and user-facing auth/permission/network error states; kept queue_public anonymous.",
+        "links": [
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/healthcare/medical-camp/ehrs-frontend-vite/-/merge_requests/593",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "html-css",
+          "internationalization",
+          "jwt-auth",
+          "react",
+          "socket-io",
+          "software-testing",
+          "typescript"
+        ]
+      },
+      {
+        "id": "ehrs-password-utils-security",
+        "experienceId": "swecha-internship",
+        "projectGroup": "EHRS (Swecha)",
+        "title": "Consolidated reusable password utilities (Argon2id + legacy bcrypt)",
+        "summary": "Introduced lib.security.passwords with Argon2id for new hashes, legacy bcrypt validation and rehash handling, ambiguous 72-byte boundary protection, and passlib→pwdlib migration.",
+        "links": [
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/healthcare/medical-camp/ehrs-fastapi/-/merge_requests/294",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "application-security",
+          "fastapi",
+          "jwt-auth",
+          "python",
+          "software-testing"
+        ]
+      },
+      {
+        "id": "ehrs-pharmacy-notification-tracking",
+        "experienceId": "swecha-internship",
+        "projectGroup": "EHRS (Swecha)",
+        "title": "Per-user pharmacy notification tracking",
+        "summary": "Added UserNotification recipient-state model/migration, backfill, per-user read/unread/read-all/hide semantics, atomic shared notification + recipient creation, and SSE-after-commit behavior.",
+        "links": [
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/healthcare/medical-camp/ehrs-fastapi/-/merge_requests/303",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "alembic",
+          "fastapi",
+          "postgresql",
+          "python",
+          "rest-api-design",
+          "software-testing",
+          "sql",
+          "sqlalchemy"
+        ]
+      },
+      {
+        "id": "ehrs-next-patient-atomic-claim",
+        "experienceId": "swecha-internship",
+        "projectGroup": "EHRS (Swecha)",
+        "title": "Atomic next-patient claim and queue hardening",
+        "summary": "Contributed atomic next-patient selection/claim endpoint and queue listing/transaction/broadcast safety fixes inside a team collaboration.",
+        "links": [
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/healthcare/medical-camp/ehrs-fastapi/-/merge_requests/242",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "fastapi",
+          "postgresql",
+          "python",
+          "rest-api-design",
+          "software-testing",
+          "sql",
+          "sqlalchemy"
+        ]
+      },
+      {
+        "id": "ehrs-analytics-dispensed-medicines",
+        "experienceId": "swecha-internship",
+        "projectGroup": "EHRS (Swecha)",
+        "title": "Camp analytics: dispensed-medicine patient details and volunteer counts",
+        "summary": "Extended medicines analytics with patient-level dispensed details and added camp-scoped volunteer counts/drill-down with distinct counting and joined loads.",
+        "links": [
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/healthcare/medical-camp/ehrs-fastapi/-/merge_requests/286",
+            "type": "merge-request"
+          },
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/healthcare/medical-camp/ehrs-fastapi/-/merge_requests/292",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "fastapi",
+          "postgresql",
+          "python",
+          "rest-api-design",
+          "software-testing",
+          "sql",
+          "sqlalchemy"
+        ]
+      },
+      {
+        "id": "ehrs-volunteer-registration-auth-hardening",
+        "experienceId": "swecha-internship",
+        "projectGroup": "EHRS (Swecha)",
+        "title": "Volunteer registration authorization and promotion-eligibility hardening",
+        "summary": "Contributed fixes inside team collaboration for profile auth before sensitive data, food-arrangement authorization/aggregation, volunteer lookup/badge loading, and attendance-based promotion eligibility regression tests.",
+        "links": [
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/healthcare/medical-camp/ehrs-fastapi/-/merge_requests/274",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "application-security",
+          "fastapi",
+          "postgresql",
+          "python",
+          "software-testing",
+          "sql",
+          "sqlalchemy"
+        ]
+      },
+      {
+        "id": "ehrs-sms-otp-safe-logging",
+        "experienceId": "swecha-internship",
+        "projectGroup": "EHRS (Swecha)",
+        "title": "SMS OTP delivery failure logging without sensitive data",
+        "summary": "Logged SMS delivery failures explicitly while redacting phone numbers, OTPs, API keys, provider bodies and raw exception data; preserved HTTPX flow.",
+        "links": [
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/healthcare/medical-camp/ehrs-fastapi/-/merge_requests/293",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "application-security",
+          "fastapi",
+          "python",
+          "software-testing"
+        ]
+      },
+      {
+        "id": "corpus-client-read-speech-batch-fix",
+        "experienceId": "swecha-internship",
+        "projectGroup": "Corpus Client App (Swecha)",
+        "title": "ReadSpeech partial batch submission failure handling",
+        "summary": "Tracked per-recording submission results, preserved failed recordings for retry, and corrected partial-failure/success messaging with tests and i18n keys.",
+        "links": [
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/corpus/corpus-client-app/-/merge_requests/587",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "html-css",
+          "internationalization",
+          "react",
+          "software-testing",
+          "typescript"
+        ]
+      },
+      {
+        "id": "corpus-client-telugu-dialect",
+        "experienceId": "swecha-internship",
+        "projectGroup": "Corpus Client App (Swecha)",
+        "title": "Telugu dialect field for upload form",
+        "summary": "Contributed Telugu-only dialect dropdown behavior, validation and i18n updates on a team collaboration.",
+        "links": [
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/corpus/corpus-client-app/-/merge_requests/404",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "html-css",
+          "internationalization",
+          "react",
+          "typescript"
+        ]
+      },
+      {
+        "id": "corpus-client-language-selection",
+        "experienceId": "swecha-internship",
+        "projectGroup": "Corpus Client App (Swecha)",
+        "title": "Language selection and language-code alignment",
+        "summary": "Aligned language selection with API language codes/response objects and fixed language-selection flow/localization behavior in team collaboration.",
+        "links": [
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/corpus/corpus-client-app/-/merge_requests/379",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "html-css",
+          "internationalization",
+          "react",
+          "software-testing",
+          "typescript"
+        ]
+      },
+      {
+        "id": "graphics-devdays-poster",
+        "experienceId": "swecha-internship",
+        "projectGroup": "PublicDesign/graphics (Swecha)",
+        "title": "DevDays Hyderabad A0 poster and print-ready assets",
+        "summary": "Created DevDays Hyderabad A0 poster vector and delivered print-ready PDF plus downloadable PNG asset updates.",
+        "links": [
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/PublicDesign/graphics/-/merge_requests/49",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "technical-documentation"
+        ]
+      },
+      {
+        "id": "internship-portal-mou-registry",
+        "experienceId": "swecha-internship",
+        "projectGroup": "Internship Portal (Swecha)",
+        "title": "MoU registry/form and team docs contributions",
+        "summary": "Implemented TPO/Admin-authorized MoU partner registry and HTMX create/edit MoU form with validation, duplicate protection and tests; also added team documentation entry.",
+        "links": [
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/internships/internship-portal/-/merge_requests/34",
+            "type": "merge-request"
+          },
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/internships/internship-portal/-/merge_requests/36",
+            "type": "merge-request"
+          },
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/internships/internship-portal/-/merge_requests/10",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "fastapi",
+          "html-css",
+          "python",
+          "rest-api-design",
+          "software-testing",
+          "sql"
+        ]
+      },
+      {
+        "id": "contribution-analytics-theme-and-time-logged",
+        "experienceId": "swecha-internship",
+        "projectGroup": "Contribution Analytics (Swecha)",
+        "title": "ThemeToggle refactor and institution time-logged analytics",
+        "summary": "Extracted reusable ThemeToggle component in frontend and added time-logged field to institution analytics backend.",
+        "links": [
+          {
+            "label": "Frontend contribution",
+            "url": "https://code.swecha.org/tools/contribution-analytics-platform/contribution-analytics-frontend/-/merge_requests/262",
+            "type": "merge-request"
+          },
+          {
+            "label": "Backend contribution",
+            "url": "https://code.swecha.org/tools/contribution-analytics-platform/contribution-analytics-backend/-/merge_requests/57",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "fastapi",
+          "python",
+          "react",
+          "software-testing",
+          "sql",
+          "typescript"
+        ]
+      },
+      {
+        "id": "slides-cicd-presentation",
+        "experienceId": "swecha-internship",
+        "projectGroup": "Internship Slides (Swecha)",
+        "title": "CI/CD pipeline presentation",
+        "summary": "Authored an interactive HTML/CSS/JS slide deck explaining CI/CD fundamentals and GitLab CI pipelines.",
+        "links": [
+          {
+            "label": "View contribution",
+            "url": "https://code.swecha.org/internships/slides/-/merge_requests/13",
+            "type": "merge-request"
+          }
+        ],
+        "skillIds": [
+          "technical-documentation"
+        ]
+      }
+    ]
+  },
+  "experienceCopy": {
+    "contributionGroups": [
+      {
+        "id": "ehrs",
+        "label": "EHRS (Swecha)",
+        "type": "team-project",
+        "summary": "Healthcare camp EHR platform contributions across backend and frontend.",
+        "items": [
+          "ehrs-queue-realtime-redis-socketio",
+          "ehrs-frontend-socketio-jwt-auth",
+          "ehrs-password-utils-security",
+          "ehrs-pharmacy-notification-tracking",
+          "ehrs-next-patient-atomic-claim",
+          "ehrs-analytics-dispensed-medicines",
+          "ehrs-volunteer-registration-auth-hardening",
+          "ehrs-sms-otp-safe-logging"
+        ]
+      },
+      {
+        "id": "corpus",
+        "label": "Corpus Client / Corpus Server (Swecha)",
+        "type": "team-project",
+        "summary": "Corpus platform contributions (separate from Corpus Insight Hub).",
+        "items": [
+          "corpus-client-read-speech-batch-fix",
+          "corpus-client-telugu-dialect",
+          "corpus-client-language-selection"
+        ]
+      },
+      {
+        "id": "other-swecha",
+        "label": "Other Swecha Contributions",
+        "type": "mixed",
+        "summary": "Portal, analytics, design, and documentation contributions.",
+        "items": [
+          "graphics-devdays-poster",
+          "internship-portal-mou-registry",
+          "contribution-analytics-theme-and-time-logged",
+          "slides-cicd-presentation"
+        ]
+      }
+    ],
+    "displayRules": {}
+  },
+  "skillsPresentation": {
+    "defaultView": {
+      "label": "Core skills (default)",
+      "description": "A focused summary view of core technologies.",
+      "groups": [
+        {
+          "label": "Languages",
+          "skillIds": [
+            "python",
+            "typescript",
+            "javascript",
+            "java",
+            "kotlin",
+            "sql"
+          ]
+        },
+        {
+          "label": "Web & Backend",
+          "skillIds": [
+            "react",
+            "vite",
+            "tailwind-css",
+            "fastapi",
+            "flask",
+            "rest-api-design"
+          ]
+        },
+        {
+          "label": "Mobile & Systems",
+          "skillIds": [
+            "android",
+            "jetpack-compose",
+            "dns-networking",
+            "application-security"
+          ]
+        },
+        {
+          "label": "AI / Data",
+          "skillIds": [
+            "machine-learning",
+            "onnx-runtime",
+            "speech-synthesis",
+            "audio-signal-analysis",
+            "three-js"
+          ]
+        },
+        {
+          "label": "Practices",
+          "skillIds": [
+            "software-testing",
+            "git-github-gitlab",
+            "technical-documentation",
+            "privacy-by-design"
+          ]
+        }
+      ]
+    },
+    "fullView": {
+      "label": "Full skill map (expandable)",
+      "categories": [
+        {
+          "id": "languages",
+          "label": "Programming Languages",
+          "skillIds": [
+            "python",
+            "typescript",
+            "javascript",
+            "java",
+            "kotlin",
+            "sql"
+          ]
+        },
+        {
+          "id": "frontend",
+          "label": "Frontend Development",
+          "skillIds": [
+            "html-css",
+            "react",
+            "vite",
+            "tailwind-css",
+            "three-js",
+            "internationalization"
+          ]
+        },
+        {
+          "id": "backend",
+          "label": "Backend Development",
+          "skillIds": [
+            "flask",
+            "fastapi",
+            "rest-api-design",
+            "sqlalchemy",
+            "alembic",
+            "redis",
+            "socket-io",
+            "jwt-auth"
+          ]
+        },
+        {
+          "id": "databases",
+          "label": "Databases",
+          "skillIds": [
+            "postgresql",
+            "sqlite"
+          ]
+        },
+        {
+          "id": "ai-ml",
+          "label": "Artificial Intelligence & Machine Learning",
+          "skillIds": [
+            "machine-learning",
+            "numpy",
+            "pandas",
+            "matplotlib",
+            "opencv",
+            "onnx-runtime",
+            "speech-synthesis",
+            "indic-language-processing",
+            "audio-signal-analysis",
+            "gradio",
+            "tensorflow-keras",
+            "nltk"
+          ]
+        },
+        {
+          "id": "security-networking",
+          "label": "Cyber Security & Networking",
+          "skillIds": [
+            "dns-networking",
+            "application-security",
+            "privacy-by-design",
+            "linux"
+          ]
+        },
+        {
+          "id": "android",
+          "label": "Android Development",
+          "skillIds": [
+            "android",
+            "jetpack-compose",
+            "capacitor",
+            "adb"
+          ]
+        },
+        {
+          "id": "data-viz",
+          "label": "Data Visualization",
+          "skillIds": [
+            "three-js",
+            "matplotlib",
+            "audio-signal-analysis"
+          ]
+        },
+        {
+          "id": "practices",
+          "label": "Testing & Development Practices",
+          "skillIds": [
+            "data-provenance",
+            "containerization",
+            "deployment-configuration",
+            "software-testing",
+            "technical-documentation",
+            "git-github-gitlab"
+          ]
+        }
+      ],
+      "description": "The complete list of technologies across all categories."
+    }
+  },
+  "certifications": {
+    "certifications": [
+      {
+        "id": "nptel-dbms",
+        "name": "NPTEL Certification in DBMS",
+        "issuer": "NPTEL",
+        "dateLabel": "Jan–Mar 2024",
+        "status": "resume-only",
+        "publishable": false,
+        "skillIds": [
+          "sql"
+        ]
+      },
+      {
+        "id": "skilltimate-ai-deep-learning-internship",
+        "name": "Certificate of Internship — Advanced AI and Deep Learning",
+        "issuer": "Skilltimate Technologies",
+        "dateLabel": "13 May 2024 – 25 May 2024",
+        "status": "verified-document",
+        "publishable": false,
+        "skillIds": [
+          "machine-learning",
+          "python"
+        ]
+      },
+      {
+        "id": "infosys-springboard-virtual-internship-cert",
+        "name": "Infosys Springboard Machine Learning Internship (Completion Certificate)",
+        "issuer": "Infosys Springboard",
+        "dateLabel": "Dec 2025 – Feb 2026",
+        "status": "resume-only",
+        "publishable": false,
+        "skillIds": [
+          "machine-learning",
+          "python"
+        ]
+      }
+    ],
+    "achievements": [
+      {
+        "id": "opentv-hub-v1-release",
+        "title": "OpenTV Hub v1.0.0 Public Release",
+        "dateLabel": "18 Nov 2026",
+        "summary": "Published OpenTV Hub v1.0.0 on GitLab with an attached APK release asset.",
+        "publishable": true
+      },
+      {
+        "id": "devdays-hyderabad-poster",
+        "title": "DevDays Hyderabad Poster Contribution",
+        "dateLabel": "Dec 2026",
+        "summary": "DevDays Hyderabad A0 poster/vector/PDF/PNG contribution in PublicDesign/graphics (Swecha).",
+        "publishable": true
+      },
+      {
+        "id": "exohabitai-vision-public-source-release",
+        "title": "ExoHabitAI-Vision Public Source Release",
+        "dateLabel": "22 Dec 2026",
+        "summary": "Published ExoHabitAI-Vision as a public source-only scientific platform on GitHub.",
+        "publishable": true
+      }
+    ]
+  }
+}
