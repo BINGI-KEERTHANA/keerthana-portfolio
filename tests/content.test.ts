@@ -1,12 +1,12 @@
 import { describe, it, expect } from 'vitest'
-import { projects, skills, flagshipProjects, getProjectsForSkill, isLocal } from '../src/content/data'
+import { content, projects, skills, flagshipProjects, getProjectsForSkill } from '../src/content/data'
 
 describe('content integrity', () => {
   it('has the expected project set for the active content mode', () => {
     const ids = projects.map((p) => p.id)
     expect(ids).not.toContain('lane-detection-system')
     expect(ids).not.toContain('ai-disease-outbreak')
-    if (isLocal) {
+    if (content.meta?.mode === 'local') {
       expect(projects).toHaveLength(8)
     } else {
       expect(projects).toHaveLength(6)
