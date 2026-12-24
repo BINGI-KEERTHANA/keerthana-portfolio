@@ -134,11 +134,20 @@ describe('project presentation helpers', () => {
 })
 
 describe('content relationships and privacy scrub', () => {
-  it('keeps eight local projects, three local-only ones, and 48 skills', () => {
-    expect(projects).toHaveLength(8)
+  it('keeps expected project counts for active mode and excludes restricted content in public-safe content', () => {
     expect(skills).toHaveLength(48)
-    const localOnly = projects.filter((p) => p.publicVisibility === 'local-only').map((p) => p.id).sort()
-    expect(localOnly).toEqual(['ai-disease-outbreak', 'lane-detection-system'])
+    const ids = projects.map((p) => p.id)
+    expect(ids).not.toContain('lane-detection-system')
+    expect(ids).not.toContain('ai-disease-outbreak')
+    if (content.meta?.mode === 'local') {
+      expect(projects).toHaveLength(8)
+      const localOnly = projects.filter((p) => p.publicVisibility === 'local-only').map((p) => p.id).sort()
+      expect(localOnly).toEqual(['ai-disease-outbreak', 'lane-detection-system'])
+    } else {
+      expect(projects).toHaveLength(6)
+      const localOnly = projects.filter((p) => p.publicVisibility === 'local-only').map((p) => p.id)
+      expect(localOnly).toEqual([])
+    }
     expect(projects.find((p) => p.id === 'exohabitai')?.slug).toBe('exohabitai')
   })
 
