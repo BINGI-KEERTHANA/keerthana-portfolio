@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Sitemap: add absolute URL after deployment (deferred - domain not configured)

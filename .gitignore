@@ -1,0 +1,56 @@
+# Dependencies / builds
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+coverage/
+playwright-report/
+test-results/
+
+# Env/secrets
+.env
+.env.*
+!.env.example
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Internal/local-only source data and editorial copies (sensitive/restricted metadata)
+data/
+content/
+design/
+
+# Internal phase reports, screenshots, backups
+docs/
+
+# Local private assets (never publish)
+local-assets/
+
+# Private personal files
+**/*[Rr][Ee][Ss][Uu][Mm][Ee]*.pdf
+!public/resume/*redacted*.pdf
+**/*certificate*scan*
+**/*DocScanner*
+public/certificates/*.pdf
+*.pem
+*.key
+
+# Tool/runtime artifacts
+.playwright-mcp/
+.tmp*
+*.log
+
+# Local backups / temp
+/tmp/
+
+# Internal scripts
+scripts/validate_phase1.py
+
+# Restricted project icons (local-only projects)
+public/icons/projects/ai-disease-outbreak.svg
+public/icons/projects/lane-detection-system.svg
