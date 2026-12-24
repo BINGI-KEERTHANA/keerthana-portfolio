@@ -12,9 +12,14 @@ describe('content integrity', () => {
       expect(projects).toHaveLength(6)
     }
   })
-  it('has 3 flagships', () => {
-    expect(flagshipProjects).toHaveLength(3)
-    expect(flagshipProjects.map((p) => p.id).sort()).toEqual(['corpus-insight-hub', 'exohabitai', 'iot-guardian'])
+  it('has 3 flagships in local mode', () => {
+    if (content.meta?.mode === 'local') {
+      expect(flagshipProjects).toHaveLength(3)
+      expect(flagshipProjects.map((p) => p.id).sort()).toEqual(['corpus-insight-hub', 'exohabitai', 'iot-guardian'])
+    } else {
+      // Public-safe generated content omits tier metadata by design.
+      expect(flagshipProjects).toHaveLength(0)
+    }
   })
   it('has 48 skills', () => {
     expect(skills).toHaveLength(48)
